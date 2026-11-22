@@ -21,6 +21,7 @@
     "eventInnsbruck": "Official Start Innsbruck",
     "eventChamonix": "Official Finish Chamonix",
     "cols": "Passi",
+    "photos": "Foto",
     "faq": "FAQ"
   },
   "why": {
@@ -125,7 +126,7 @@
     "date": "Chamonix, 4 settembre 2027",
     "meta": "60 km | 1.500 m di dislivello | Col des Montets | ghiacciaio del Trient",
     "introTitle": "Il viaggio finisce qui — fanne parte",
-    "introBody1": "Per nove giorni, un plotone di ciclisti per il clima percorrerà 740 km di terreno alpino — testimoni di ghiacciai in ritirata, comunità che si adattano e un pianeta che chiede azione. <strong>Sabato 4 settembre</strong>, quel viaggio termina a Chamonix. E tu puoi esserci al traguardo.",
+    "introBody1": "Per nove giorni, un plotone di ciclisti per il clima percorrerà oltre 800 km di terreno alpino — testimoni di ghiacciai in ritirata, comunità che si adattano e un pianeta che chiede azione. <strong>Sabato 4 settembre</strong>, quel viaggio termina a Chamonix. E tu puoi esserci al traguardo.",
     "section1Title": "Pedala con noi — unisciti alla Chamonix Climate Ride",
     "section1Body1": "Questo è il tuo momento. Ciclisti locali della regione di Chamonix: uscite, allacciate i pedali e percorrete gli ultimi chilometri accanto a un plotone che ha attraversato le Alpi per una ragione. Insieme renderete il traguardo indimenticabile — e manderete un messaggio potente: l’azione climatica inizia qui, all’ombra di un ghiacciaio che si restringe.",
     "section1Body2": "Alle 12:30 si parte dal <strong>Centre des Congrès Le Majestic</strong>. Il percorso ti porta alla Buvette du Glacier du Trient — faccia a faccia con ciò che resta del ghiacciaio del Trient — dove incontrerai il gruppo che ha pedalato fin da Innsbruck. Ciò che vedrai lì rimarrà con te. Poi si torna insieme oltre il confine franco-svizzero, su per il Col des Montets — con una sosta allo chalet del Col des Montets per scoprire l'ecosistema montano — prima della discesa verso Chamonix, dove sarete accolti dal pubblico in Place du Triangle de l'Amitié.",
@@ -202,7 +203,7 @@
   "faq": {
     "h2": "Domande Frequenti",
     "question1": "Che cos’è la Glorious Glacier Ride?",
-    "answer1": "La Glorious Glacier Ride è un’esperienza in bicicletta lungo i ghiacciai più belli, ma in via di scioglimento, delle Alpi, con l’obiettivo di sensibilizzare sul cambiamento climatico. Il percorso totale supera i 1.500 km e ci sono oltre 30.000 metri di dislivello da superare. I partecipanti raccolgono fondi per la rimozione di CO₂: invitano amici, familiari, ecc. a rimuovere CO₂ dall’atmosfera attraverso la loro campagna di raccolta fondi individuale.",
+    "answer1": "La Glorious Glacier Ride è un’esperienza in bicicletta lungo i ghiacciai più belli, ma in via di scioglimento, delle Alpi, con l’obiettivo di sensibilizzare sul cambiamento climatico. Il percorso totale supera gli 800 km e ci sono oltre 17.000 metri di dislivello da superare. I partecipanti raccolgono fondi per la rimozione di CO₂: invitano amici, familiari, ecc. a rimuovere CO₂ dall’atmosfera attraverso la loro campagna di raccolta fondi individuale.",
     "question2": "Come posso sostenere i partecipanti?",
     "answer2": "Puoi fare una donazione a un partecipante a tua scelta. Puoi optare per una cartolina che ti verrà inviata o fare una donazione diretta. Con il tuo contributo aiuterai il partecipante a raggiungere il suo obiettivo di rimozione di CO₂!",
     "question3": "Qual è l’impatto del cambiamento climatico sui ghiacciai?",
@@ -222,7 +223,7 @@
     "question10": "Quando si svolge la Glorious Glacier Ride?",
     "answer10": "La terza edizione della Glorious Glacier Ride si svolgerà dal 27 agosto al 4 settembre 2027, da Innsbruck a Chamonix. Puoi percorrere l'intero itinerario o solo alcune tappe, e puoi anche pedalare il percorso da solo o con gli amici in un altro momento. Per iscriversi, compila il modulo <strong><a href='/interest.html'>qui</a></strong>.",
     "question11": "Quanto dura la Glorious Glacier Ride?",
-    "answer11": "La Glorious Glacier Ride 2027 dura nove giorni: partenza da Innsbruck venerdì 27 agosto, arrivo a Chamonix sabato 4 settembre. Il percorso supera i 750 chilometri con oltre 16.000 metri di dislivello. Il programma dettagliato giorno per giorno seguirà a breve. Non è necessario percorrerlo tutto: si possono affrontare anche solo alcune tappe, ad esempio la prima da Innsbruck.",
+    "answer11": "La Glorious Glacier Ride 2027 dura nove giorni: partenza da Innsbruck venerdì 27 agosto, arrivo a Chamonix sabato 4 settembre. Il percorso supera gli 800 chilometri con oltre 17.000 metri di dislivello. Il programma dettagliato giorno per giorno seguirà a breve. Non è necessario percorrerlo tutto: si possono affrontare anche solo alcune tappe, ad esempio la prima da Innsbruck.",
     "question12": "Posso anche percorrere solo una parte della Glorious Glacier Ride?",
     "answer12": "Sì, è possibile. Idealmente, dovresti passare almeno per i ghiacciai Morteratsch, Rhône e Aletsch, e visitare la Mer de Glace vicino a Chamonix.",
     "question13": "Quanto costa partecipare?",

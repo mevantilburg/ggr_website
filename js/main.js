@@ -211,6 +211,7 @@ function formatStageDate(stats) {
     const date = new Date(`${stats.day}T12:00:00`);
     let label = date.toLocaleDateString(lang, { weekday: 'long', day: 'numeric', month: 'long' });
     label = label.charAt(0).toUpperCase() + label.slice(1);
+    if (stats.restDay) label += ` – ${REST_DAY_LABEL[lang] || REST_DAY_LABEL.en}`;
     return label;
 }
 
@@ -267,10 +268,6 @@ class RouteRenderer {
          <div class="${className}" ${onclickAttr} ${dataAttr} style="${postcard ? 'cursor: pointer;' : ''}">
             <div class="day_label">
                 <img class="icon" src="img/day.svg" />
-                ${formatStageDay(day.id, stats)}
-            </div>
-            <div class="day_label">
-                <img class="icon" src="img/day.svg" style="visibility:hidden" aria-hidden="true" />
                 <span>${formatStageDate(stats)}</span>
             </div>
             <div class="day_label">

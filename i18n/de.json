@@ -21,6 +21,7 @@
     "eventInnsbruck": "Official Start Innsbruck",
     "eventChamonix": "Official Finish Chamonix",
     "cols": "Pässe",
+    "photos": "Fotos",
     "faq": "FAQ"
   },
   "why": {
@@ -125,7 +126,7 @@
     "date": "Chamonix, 4. September 2027",
     "meta": "60 km | 1.500 Höhenmeter | Col des Montets | Trient-Gletscher",
     "introTitle": "Die Reise endet hier — sei dabei",
-    "introBody1": "Neun Tage lang kämpft sich ein Peloton aus Klimaradelnden durch 740 km Alpengelände — Zeuge werdend von schmelzenden Gletschern, sich anpassenden Gemeinschaften und einem Planeten, der nach Handeln ruft. <strong>Am Samstag, dem 4. September,</strong> endet diese Reise in Chamonix. Und du kannst beim Zieleinlauf dabei sein.",
+    "introBody1": "Neun Tage lang kämpft sich ein Peloton aus Klimaradelnden durch mehr als 800 km Alpengelände — Zeuge werdend von schmelzenden Gletschern, sich anpassenden Gemeinschaften und einem Planeten, der nach Handeln ruft. <strong>Am Samstag, dem 4. September,</strong> endet diese Reise in Chamonix. Und du kannst beim Zieleinlauf dabei sein.",
     "section1Title": "Fahr mit uns — schließ dich der Chamonix Climate Ride an",
     "section1Body1": "Das ist dein Moment. Lokale Fahrende aus der Region Chamonix: kommt raus, klickt ein und fahrt die letzten Kilometer neben einem Peloton, das die Alpen aus einem bestimmten Grund überquert hat. Gemeinsam macht ihr das Ziel unvergesslich — und sendet eine kraftvolle Botschaft, dass Klimahandeln hier beginnt, im Schatten eines schwindenden Gletschers.",
     "section1Body2": "Um 12:30 Uhr startest du vom <strong>Centre des Congrès Le Majestic</strong>. Die Route führt dich zur Buvette du Glacier du Trient — von Angesicht zu Angesicht mit dem, was vom Trient-Gletscher übrig geblieben ist — wo du auf das Peloton triffst, das den ganzen Weg von Innsbruck geradelt ist. Was du dort siehst, bleibt dir. Dann geht es gemeinsam zurück über die schweizerisch-französische Grenze, den Col des Montets hinauf — mit einem Halt an der Hütte am Col des Montets, um das Bergökosystem kennenzulernen — bevor es hinunter nach Chamonix geht, wo dich das Publikum auf der Place du Triangle de l'Amitié empfängt.",
@@ -202,7 +203,7 @@
   "faq": {
     "h2": "Häufig gestellte Fragen",
     "question1": "Was ist die Glorious Glacier Ride?",
-    "answer1": "Die Glorious Glacier Ride ist ein Fahrradabenteuer entlang der schönsten, aber schrumpfenden Gletscher der Alpen, um das Bewusstsein für den Klimawandel zu schärfen. Die gesamte Strecke ist über 1.500 km lang und es müssen über 30.000 Höhenmeter bewältigt werden. Die Teilnehmenden sammeln Spenden für die Entfernung von CO₂: Sie laden Freunde, Familie usw. dazu ein, CO₂ aus der Atmosphäre über ihre individuelle Spendenkampagne zu entfernen.",
+    "answer1": "Die Glorious Glacier Ride ist ein Fahrradabenteuer entlang der schönsten, aber schrumpfenden Gletscher der Alpen, um das Bewusstsein für den Klimawandel zu schärfen. Die gesamte Strecke ist über 800 km lang und es müssen über 17.000 Höhenmeter bewältigt werden. Die Teilnehmenden sammeln Spenden für die Entfernung von CO₂: Sie laden Freunde, Familie usw. dazu ein, CO₂ aus der Atmosphäre über ihre individuelle Spendenkampagne zu entfernen.",
     "question2": "Wie kann ich die Teilnehmenden unterstützen?",
     "answer2": "Du kannst eine Spende an eine*n Teilnehmer*in deiner Wahl leisten. Du kannst dich für eine Postkarte entscheiden, die dir zugeschickt wird, oder eine direkte Spende tätigen. Mit deinem Beitrag hilfst du deinem*r Teilnehmenden, ihr CO₂-Entfernungsziel zu erreichen!",
     "question3": "Welche Auswirkungen hat der Klimawandel auf Gletscher?",
@@ -222,7 +223,7 @@
     "question10": "Wann findet die Glorious Glacier Ride statt?",
     "answer10": "Die dritte Ausgabe findet vom 27. August bis 4. September 2027 statt. Start ist am <strong>Freitag, 27. August, in Innsbruck</strong>, das Ziel wird am Samstag, 4. September, in Chamonix erreicht. Du kannst die ganze Route oder einzelne Etappen mitfahren, oder die Route auch unabhängig fahren, wann immer du bereit für die Herausforderung bist. Melde dich <strong><a href='/interest.html'>hier</a></strong> an.",
     "question11": "Wie lange dauert die Glorious Glacier Ride?",
-    "answer11": "Die Glorious Glacier Ride 2027 dauert neun Tage: Start in Innsbruck am Freitag, 27. August, Ankunft in Chamonix am Samstag, 4. September. Die Route umfasst mehr als 750 Kilometer und über 16.000 Höhenmeter. Das vollständige Tagesprogramm folgt in Kürze. Du musst nicht alles fahren: Auch einzelne Etappen sind möglich, zum Beispiel die erste Etappe ab Innsbruck.",
+    "answer11": "Die Glorious Glacier Ride 2027 dauert neun Tage: Start in Innsbruck am Freitag, 27. August, Ankunft in Chamonix am Samstag, 4. September. Die Route umfasst mehr als 800 Kilometer und über 17.000 Höhenmeter. Das vollständige Tagesprogramm folgt in Kürze. Du musst nicht alles fahren: Auch einzelne Etappen sind möglich, zum Beispiel die erste Etappe ab Innsbruck.",
     "question12": "Kann ich auch nur einen Teil der Glorious Glacier Ride fahren?",
     "answer12": "Ja, das geht. Idealerweise fährst du mindestens an den Gletschern Morteratsch, Rhône und Aletsch vorbei und besuchst die Mer de Glace in der Nähe von Chamonix.",
     "question13": "Was kostet die Teilnahme?",
