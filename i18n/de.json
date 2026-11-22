@@ -302,5 +302,18 @@
     "email": "Du erhältst außerdem eine Bestätigung per E-Mail.",
     "ctaRoute": "Zur Route",
     "ctaNewsletter": "E-Mail-Updates erhalten"
+  },
+  "photos": {
+    "metaTitle": "Fotos | Glorious Glacier Ride",
+    "h1": "Fotos",
+    "intro": "Erlebe die bisherigen Ausgaben der Glorious Glacier Ride noch einmal. Die Alben öffnen sich in Google Fotos.",
+    "h2026": "Glorious Glacier Ride 2026",
+    "p2026": "Von Innsbruck nach Chamonix: Fotos der zweiten Ausgabe",
+    "h2025": "Glorious Glacier Ride 2025",
+    "p2025": "Fotos der ersten Ausgabe",
+    "open": "Album ansehen",
+    "reports2025": "Lies auch die <a href='/updates.html'>Tagesberichte von 2025</a>.",
+    "homeH2": "Fotos der bisherigen Ausgaben",
+    "homeText": "Erlebe die Glorious Glacier Ride 2025 und 2026 noch einmal in Fotos!"
   }
 }

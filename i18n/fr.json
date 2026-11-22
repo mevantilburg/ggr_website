@@ -303,5 +303,18 @@
     "email": "Vous recevrez également une confirmation par e-mail.",
     "ctaRoute": "Voir l'itinéraire",
     "ctaNewsletter": "Recevoir les actualités par e-mail"
+  },
+  "photos": {
+    "metaTitle": "Photos | Glorious Glacier Ride",
+    "h1": "Photos",
+    "intro": "Revivez les éditions précédentes de la Glorious Glacier Ride. Les albums s'ouvrent dans Google Photos.",
+    "h2026": "Glorious Glacier Ride 2026",
+    "p2026": "D'Innsbruck à Chamonix : les photos de la deuxième édition",
+    "h2025": "Glorious Glacier Ride 2025",
+    "p2025": "Les photos de la première édition",
+    "open": "Voir l'album",
+    "reports2025": "Lisez aussi les <a href='/updates.html'>comptes rendus quotidiens de 2025</a>.",
+    "homeH2": "Photos des éditions précédentes",
+    "homeText": "Revivez la Glorious Glacier Ride 2025 et 2026 en photos !"
   }
 }

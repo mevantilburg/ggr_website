@@ -302,5 +302,18 @@
     "email": "Je ontvangt ook een bevestiging per e-mail.",
     "ctaRoute": "Bekijk de route",
     "ctaNewsletter": "Ontvang e-mailupdates"
+  },
+  "photos": {
+    "metaTitle": "Foto's | Glorious Glacier Ride",
+    "h1": "Foto's",
+    "intro": "Beleef de vorige edities van de Glorious Glacier Ride opnieuw. De albums openen in Google Foto's.",
+    "h2026": "Glorious Glacier Ride 2026",
+    "p2026": "Van Innsbruck naar Chamonix: foto's van de tweede editie",
+    "h2025": "Glorious Glacier Ride 2025",
+    "p2025": "Foto's van de eerste editie",
+    "open": "Bekijk het album",
+    "reports2025": "Lees ook de <a href='/updates.html'>dagverslagen van 2025</a>.",
+    "homeH2": "Foto's van eerdere edities",
+    "homeText": "Beleef de Glorious Glacier Ride 2025 en 2026 opnieuw in foto's!"
   }
 }
