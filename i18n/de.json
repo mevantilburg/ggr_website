@@ -28,11 +28,11 @@
     "p1": "letscher sind für das Leben auf der Erde unerlässlich. Milliarden von Menschen - sowohl in Gebirgsregionen als auch in Großstädten - sind auf Gletscher angewiesen, um Trinkwasser und Nahrungsmittel zu produzieren. Gletscher sind unsere natürlichen Wasserreservoirs.",
     "p2": "Aufgrund des Klimawandels schrumpfen die Gletscher jedoch in einem alarmierenden Tempo. Es fällt weniger Schnee und die höheren Temperaturen lassen jedes Jahr mehr Eis schmelzen als neu hinzukommt. In den Alpen ist dies deutlich sichtbar: Viele kleine Gletscher sind bereits verschwunden."
   },
-  "2026": {
-    "h2": "Nehmen Sie 2026 teil!",
-    "p1": "Auch im Jahr 2026 organisiert Cycling 4 Climate die Glorious Glacier Ride. Radfahrer aus ganz Europa können die schönsten Aussichten der Alpen genießen und sich gleichzeitig aktiv für den Klimaschutz engagieren.",
-    "p2": "Sie können die Route alleine oder mit Freunden radeln oder an der organisierten Tour teilnehmen. Mit <strong><a href=\"https://velotours.nl/reizen/10-daagse-fietsreis-glorious-glacier-ride/\">VeloTours</a></strong> starten Sie am 28. August von Innsbruck aus in Richtung Chamonix und genießen den autofreien und motorfreien Samstag beim Stelvio Bike Day!",
-    "p3": "Informationen und Anmeldung für die organisierte Tour finden Sie auf der <a href='https://velotours.nl/reizen/10-daagse-fietsreis-glorious-glacier-ride/' target='_blank'>VeloTours-Seite</a>. Wenn Sie die Route auf eigene Faust fahren möchten, <a href='mailto:joost@cycling4climate.nl?subject=interest%20in%20Glorious%20Glacier%20Ride'>lassen Sie es uns wissen</a>."
+  "2027": {
+    "h2": "Nehmen Sie 2027 teil!",
+    "p1": "Vom 27. August bis 4. September 2027 fahren Radfahrende aus ganz Europa von Innsbruck nach Chamonix: neun Tage vorbei an den größten Gletschern und über die schönsten Pässe der Alpen, während sie sich aktiv für den Klimaschutz einsetzen.",
+    "p2": "Fahren Sie die ganze Route oder eine oder mehrere Etappen mit, alleine oder mit Freunden. Wir starten am <strong>Freitag, 27. August</strong> in Innsbruck und genießen am Samstag, 28. August, den auto- und motorradfreien Stelvio Bike Day!",
+    "p3": "Möchten Sie mitfahren? <a href='/interest.html'>Lassen Sie es uns wissen</a>, dann halten wir Sie über das Programm und die Anmeldung auf dem Laufenden."
   },
   "slider": {
     "source": "Der Schlatenkees ca. 1920–1940 (links) und 2022. Quelle 1920: Österreichische Nationalbibliothek, foto L 51918-B POR MAG. via <a href=\"https://glacierchange.com/nl/schlatenkees-nl/\">glacierchange.com</a>"
@@ -41,11 +41,7 @@
     "message": "Die Gletscher, die die Berge mit „ewigem“ Schnee bedeckten, schmelzen ab. Je weniger Eis vorhanden ist, desto weniger Wasser steht für die menschliche Nutzung zur Verfügung - sei es zum Trinken, für Wasserkraft oder zur Bewässerung. Um unseren Planeten lebenswert zu erhalten, müssen wir unsere Gletscher schützen und den Klimawandel aufhalten."
   },
   "route": {
-    "h2": "Die Route",
-    "tabs": {
-      "rideYourself": "Selbst fahren",
-      "veloTours": "VeloTours"
-    }
+    "h2": "Die Route"
   },
   "map": {
     "source": "Die Gletscher in den Alpen haben seit der Erstellung dieser Karte in den 1930er Jahren mehr als die Hälfte ihres Volumens verloren."
@@ -57,7 +53,7 @@
     "h2": "Mach mit!",
     "description": "Die Glorious Glacier Ride zollt den Gletschern Tribut und macht auf das enorme Tempo aufmerksam, mit dem sie verschwinden. Schließen Sie sich unserem Peloton an und unterstützen Sie einen Teilnehmer! Sie können dies tun, indem Sie <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">eine oder mehrere Postkarten</a> kaufen. Diese werden während der Tour mit einer persönlichen Botschaft verschickt.<br><br>Mit Ihrem Kauf wird CO₂ aus der Luft entfernt, und zwar durch wirkungsvolle CO₂-Entfernungsprojekte. Während die Fahrer schwitzen, räumen Sie CO₂ auf!",
     "events": "Möchten Sie an einer der besonderen Event-Rides teilnehmen? Erfahren Sie mehr über den <a href=\"/official-start-innsbruck.html\">Official Start in Innsbruck</a> und die <a href=\"/climate-ride-chamonix.html\">Official Finish Chamonix</a>.",
-    "register": "Möchten Sie selbst (teilweise) an Glorious Glacier Ride teilnehmen und Ihre eigene CO₂-Senkungskampagne starten? <a href='mailto:joost@cycling4climate.nl?subject=interest%20in%20Glorious%20Glacier%20Ride'>Melden Sie sich bei uns</a>.",
+    "register": "Möchten Sie selbst (teilweise) an Glorious Glacier Ride teilnehmen und Ihre eigene CO₂-Senkungskampagne starten? <a href='/interest.html'>Melden Sie sich bei uns</a>.",
     "details": "Eine ausführlichere Beschreibung der Glorious Glacier Ride, einschließlich GPS-Dateien, finden Sie auf der <a href='/route.html'>Routenseite"
   },
   "info": {
@@ -85,21 +81,21 @@
   "officialStart": {
     "metaTitle": "Offizieller Start Innsbruck | Glorious Glacier Ride",
     "h1": "Offizieller Start<br>der Glorious Glacier Ride",
-    "date": "Innsbruck, 28. August 2026",
+    "date": "Innsbruck, 27. August 2027",
     "section1Title": "Fahr mit uns.<br>Werde Teil der Klimabewegung auf zwei Rädern.",
     "section1Body1": "Du liebst Radfahren, echte Herausforderungen am Berg und Abenteuer mit Sinn? Dann werde Teil von etwas Größerem und begleite die Glorious Glacier Ride bei ihrem offiziellen Start in Innsbruck.",
-    "section1Body2": "Am Freitag, dem 28. August, treffen sich die Teilnehmenden im Cool-INN Park in Innsbruck, um gemeinsam Richtung Chamonix aufzubrechen. Unser Ziel ist ein Peloton mit mindestens 50 Radfahrenden – und wir freuen uns, wenn du dabei bist. Ob du die gesamte Strecke fährst oder nur die erste Etappe mitrollst: Jeder Kilometer zählt.",
+    "section1Body2": "Am Freitag, dem 27. August, treffen sich die Teilnehmenden im Cool-INN Park in Innsbruck, um gemeinsam Richtung Chamonix aufzubrechen. Unser Ziel ist ein Peloton mit mindestens 50 Radfahrenden – und wir freuen uns, wenn du dabei bist. Ob du die gesamte Strecke fährst oder nur die erste Etappe mitrollst: Jeder Kilometer zählt.",
     "section1Body3": "Alle Teilnehmenden fahren auch für einen guten Zweck: Gemeinsam sammeln wir Spenden für den <a href=\"https://klimacent.at/\" target=\"_blank\">Klimacent</a>, eine NGO aus Tirol und Vorarlberg, die bei uns klimaresiliente Wälder stärkt und CO₂-speichernde Feuchtgebiete und Weltacker schützt. Steig aufs Rad, erlebe die Alpen und setze gemeinsam mit uns ein Zeichen für den Klimaschutz.",
     "section2Title": "Informieren. Verstehen. Aktiv werden.<br>Mach mit beim „Climate Fresk“ (Klima-Puzzle)",
-    "section2Body1": "Am Vorabend des Starts – <strong>Donnerstag, 27. August, von 16:00 bis 19:00 Uhr</strong> – laden wir zu einem <strong>interaktiven Klima-Workshop im Cool INN Park (Messepark Innsbruck)</strong> ein. Gemeinsam tauchen wir in die wissenschaftlichen Zusammenhänge des Klimawandels ein, sprechen über die Folgen des Gletscherschwunds in den Alpen und diskutieren konkrete Möglichkeiten, selbst aktiv zu werden.",
+    "section2Body1": "Am Vorabend des Starts – <strong>Donnerstag, 26. August, von 16:00 bis 19:00 Uhr</strong> – laden wir zu einem <strong>interaktiven Klima-Workshop im Cool INN Park (Messepark Innsbruck)</strong> ein. Gemeinsam tauchen wir in die wissenschaftlichen Zusammenhänge des Klimawandels ein, sprechen über die Folgen des Gletscherschwunds in den Alpen und diskutieren konkrete Möglichkeiten, selbst aktiv zu werden.",
     "section2Body2": "Mehr als 2,5 Millionen Menschen weltweit haben bereits am „Climate Fresk“ teilgenommen und den Workshop mit durchschnittlich 9 von 10 Punkten bewertet. Komm vorbei und finde heraus, warum. Für Essen und Getränke ist gesorgt. Im Anschluss an den Workshop besteht die Möglichkeit, an einer geführten Tour zum Weltacker teilzunehmen (mehr Infos <a href=\"https://www.2000m2.eu/fields/innsbruck/\" target=\"_blank\">hier</a>).",
-    "free": "<strong>Sowohl der Climate-Fresk-Workshop als auch die Teilnahme am Start-Peloton am 28. August sind kostenlos.</strong>",
+    "free": "<strong>Sowohl der Climate-Fresk-Workshop als auch die Teilnahme am Start-Peloton am 27. August sind kostenlos.</strong>",
     "ctaTitle": "Bereit? Jetzt anmelden.",
     "workshopIntro": "<strong>💡 Anmeldung zum Climate-Fresk-Workshop (auch für Freunde und Familie!):</strong>",
     "workshopCtaLabel": "Link folgt",
     "pelotonIntro": "🚴 Anmeldung zum Start-Peloton am Freitag, 28. August:",
     "pelotonCtaLabel": "Hier",
-    "fullRideIntro": "🚴 Vollständige 8-tägige Glorious Glacier Ride:",
+    "fullRideIntro": "🚴 Vollständige 9-tägige Glorious Glacier Ride:",
     "fullRideCtaLabel": "Ich möchte mehr Informationen",
     "closing": "Wir freuen uns darauf, gemeinsam mit dir ein starkes Zeichen für den Schutz unserer Alpen und Gletscher zu setzen.",
     "formTitle": "Direkt anmelden",
@@ -111,8 +107,8 @@
     "formCity": "Stadt",
     "formCityPlaceholder": "Deine Stadt",
     "formEvent": "Für welche Veranstaltung möchtest du dich anmelden?",
-    "formEventPeloton": "🚴 Start-Peloton (Freitag, 28. August)",
-    "formEventWorkshop": "💡 Climate-Fresk-Workshop (Donnerstagabend, 27. August)",
+    "formEventPeloton": "🚴 Start-Peloton (Freitag, 27. August)",
+    "formEventWorkshop": "💡 Climate-Fresk-Workshop (Donnerstagabend, 26. August)",
     "formPeople": "Anzahl Personen",
     "formComment": "Kommentar oder Frage",
     "formCommentPlaceholder": "Optional",
@@ -124,10 +120,10 @@
     "metaTitle": "Official Finish Chamonix | Glorious Glacier Ride",
     "h1": "Fahrt an den Rand einer schwindenden Welt",
     "heroSubtitle": "Lasst uns gemeinsam für die Alpengletscher fahren!",
-    "date": "Chamonix, 4. September 2026",
+    "date": "Chamonix, 4. September 2027",
     "meta": "60 km | 1.500 Höhenmeter | Col des Montets | Trient-Gletscher",
     "introTitle": "Die Reise endet hier — sei dabei",
-    "introBody1": "Eine Woche lang kämpft sich ein Peloton aus Klimaradelnden durch 740 km Alpengelände — Zeuge werdend von schmelzenden Gletschern, sich anpassenden Gemeinschaften und einem Planeten, der nach Handeln ruft. <strong>Am Freitag, dem 4. September,</strong> endet diese Reise in Chamonix. Und du kannst beim Zieleinlauf dabei sein.",
+    "introBody1": "Neun Tage lang kämpft sich ein Peloton aus Klimaradelnden durch 740 km Alpengelände — Zeuge werdend von schmelzenden Gletschern, sich anpassenden Gemeinschaften und einem Planeten, der nach Handeln ruft. <strong>Am Samstag, dem 4. September,</strong> endet diese Reise in Chamonix. Und du kannst beim Zieleinlauf dabei sein.",
     "section1Title": "Fahr mit uns — schließ dich der Chamonix Climate Ride an",
     "section1Body1": "Das ist dein Moment. Lokale Fahrende aus der Region Chamonix: kommt raus, klickt ein und fahrt die letzten Kilometer neben einem Peloton, das die Alpen aus einem bestimmten Grund überquert hat. Gemeinsam macht ihr das Ziel unvergesslich — und sendet eine kraftvolle Botschaft, dass Klimahandeln hier beginnt, im Schatten eines schwindenden Gletschers.",
     "section1Body2": "Um 12:30 Uhr startest du vom <strong>Centre des Congrès Le Majestic</strong>. Die Route führt dich zur Buvette du Glacier du Trient — von Angesicht zu Angesicht mit dem, was vom Trient-Gletscher übrig geblieben ist — wo du auf das Peloton triffst, das den ganzen Weg von Innsbruck geradelt ist. Was du dort siehst, bleibt dir. Dann geht es gemeinsam zurück über die schweizerisch-französische Grenze, den Col des Montets hinauf — mit einem Halt an der Hütte am Col des Montets, um das Bergökosystem kennenzulernen — bevor es hinunter nach Chamonix geht, wo dich das Publikum auf der Place du Triangle de l'Amitié empfängt.",
@@ -174,7 +170,7 @@
     "rideIntro": "🚴 Chamonix Climate Ride:",
     "paymentButtonLabel": "Mitmachen & Losfahren",
     "rideCtaLabel": "Hier anmelden",
-    "fullRideIntro": "🚴 Vollständige 8-tägige Glorious Glacier Ride:",
+    "fullRideIntro": "🚴 Vollständige 9-tägige Glorious Glacier Ride:",
     "fullRideCtaLabel": "Ich möchte mehr Informationen",
     "closing": "Bis bald in Chamonix. Lasst uns für die Gletscher fahren.",
     "formTitle": "Zu den Workshops & Gesprächen im Majestic anmelden",
@@ -187,9 +183,9 @@
     "formCity": "Stadt",
     "formCityPlaceholder": "Deine Stadt",
     "formEvent": "An welchem Teil möchtest du teilnehmen?",
-    "formEventWorkshop": "💡 Climate-Fresk-Workshop (Freitag, 4. September, 9:00–12:00 Uhr)",
-    "formEventWorkshop2": "🧊 Workshop „Wie man Gletscher schützt“ (Freitag, 4. September, 9:00–12:00 Uhr)",
-    "formEventPeloton": "🚴 Chamonix Climate Ride (Freitag, 4. September, Start 12:30 Uhr)",
+    "formEventWorkshop": "💡 Climate-Fresk-Workshop (Samstag, 4. September, 9:00–12:00 Uhr)",
+    "formEventWorkshop2": "🧊 Workshop „Wie man Gletscher schützt“ (Samstag, 4. September, 9:00–12:00 Uhr)",
+    "formEventPeloton": "🚴 Chamonix Climate Ride (Samstag, 4. September, Start 12:30 Uhr)",
     "formEventConference": "🎤 Gletscher-Konferenz (Nachmittag, 14:00–17:00 Uhr)",
     "formEventFilm": "🎬 Filmvorführung: Après les Glaciers (20:00–21:30 Uhr)",
     "formPeople": "Anzahl Personen",
@@ -198,7 +194,8 @@
     "formSubmit": "Anmelden",
     "formSuccess": "Danke! Wir melden uns bald bei dir.",
     "formError": "Etwas ist schiefgelaufen. Bitte versuche es erneut.",
-    "backToChamonix": "← Zurück zur Chamonix-Eventseite"
+    "backToChamonix": "← Zurück zur Chamonix-Eventseite",
+    "programme2026Note": "<strong>Hinweis:</strong> Das Programm auf dieser Seite ist das Programm von 2026. Das Programm für 2027 folgt im Laufe des Jahres 2027."
   },
   "faq": {
     "h2": "Häufig gestellte Fragen",
@@ -219,15 +216,15 @@
     "question8": "Wie wird mein Beitrag verwendet?",
     "answer8": "Wenn du über eine Postkarte spendest, werden 5 € für Druck- und Portokosten verwendet. Der restliche Teil wird für die Finanzierung eines CO₂-Entfernungsprojekts der Carboneers und myclimate eingesetzt. Die Stiftung Cycling 4 Climate zieht deine Spende ein, und am Ende wird der gesamte Betrag zur Entfernung von CO₂ verwendet.",
     "question9": "Wie kann ich die Glorious Glacier Ride fahren?",
-    "answer9": "Zunächst benötigst du natürlich eine gute körperliche Verfassung! Außerdem musst du bereit sein, eine Kampagne zur CO₂-Entfernung zu starten. Dein Ziel ist es, so viele Tonnen CO₂ (in Tonnen) zu entfernen, wie du Jahre alt bist. Wenn du also 30 Jahre alt bist, musst du 30 Tonnen CO₂ entfernen, was bei 150 € pro Tonne ein Ziel von 4.500 € bedeutet. Mit anderen Worten: Mobilisiere genügend Menschen, um gemeinsam dein Alter in CO₂ zu entfernen. Im Durchschnitt emittiert eine Person in Europa etwa ±<a href='https://www.eea.europa.eu/en/analysis/maps-and-charts/greenhouse-gases-viewer-data-viewers' target='_blank'>7,5 Tonnen</a> CO₂ pro Jahr (eine Person in den Niederlanden etwa 9 Tonnen pro Jahr).<br><br>Wenn du die GGR fahren möchtest, kannst du dich <strong><a href='https://cycling4climate.nl/glorious-glacier-ride/ggr-interest-form/' target='_blank'>hier</a></strong> anmelden.",
+    "answer9": "Zunächst benötigst du natürlich eine gute körperliche Verfassung! Außerdem musst du bereit sein, eine Kampagne zur CO₂-Entfernung zu starten. Dein Ziel ist es, so viele Tonnen CO₂ (in Tonnen) zu entfernen, wie du Jahre alt bist. Wenn du also 30 Jahre alt bist, musst du 30 Tonnen CO₂ entfernen, was bei 150 € pro Tonne ein Ziel von 4.500 € bedeutet. Mit anderen Worten: Mobilisiere genügend Menschen, um gemeinsam dein Alter in CO₂ zu entfernen. Im Durchschnitt emittiert eine Person in Europa etwa ±<a href='https://www.eea.europa.eu/en/analysis/maps-and-charts/greenhouse-gases-viewer-data-viewers' target='_blank'>7,5 Tonnen</a> CO₂ pro Jahr (eine Person in den Niederlanden etwa 9 Tonnen pro Jahr).<br><br>Wenn du die GGR fahren möchtest, kannst du dich <strong><a href='/interest.html'>hier</a></strong> anmelden.",
     "question10": "Wann findet die Glorious Glacier Ride statt?",
-    "answer10": "Die zweite Ausgabe findet vom 28. August bis 4. September 2026 statt. Start ist am <strong>Freitag, 28. August, um 9:30 Uhr im Cool INN Park in Innsbruck</strong>, das Ziel wird am 4. September in Chamonix erreicht. Am 2. September ist Ruhetag. Du kannst die Route auch unabhängig fahren, wann immer du bereit für die Herausforderung bist, oder dich der organisierten Tour von <strong><a href='https://velotours.nl/reizen/10-daagse-fietsreis-glorious-glacier-ride/' target='_blank'>VeloTours</a></strong> anschließen. Melde dich <strong><a href='https://cycling4climate.nl/glorious-glacier-ride/ggr-interest-form/' target='_blank'>hier</a></strong> an.",
+    "answer10": "Die dritte Ausgabe findet vom 27. August bis 4. September 2027 statt. Start ist am <strong>Freitag, 27. August, in Innsbruck</strong>, das Ziel wird am Samstag, 4. September, in Chamonix erreicht. Du kannst die ganze Route oder einzelne Etappen mitfahren, oder die Route auch unabhängig fahren, wann immer du bereit für die Herausforderung bist. Melde dich <strong><a href='/interest.html'>hier</a></strong> an.",
     "question11": "Wie lange dauert die Glorious Glacier Ride?",
-    "answer11": "Die Glorious Glacier Ride 2026 umfasst sieben Etappen und einen Ruhetag — insgesamt acht Tage, 756 Kilometer und über 16.000 Höhenmeter von Innsbruck nach Chamonix. Du musst nicht alles fahren: Auch einzelne Etappen sind möglich, zum Beispiel die erste Etappe ab Innsbruck nach Nauders.",
+    "answer11": "Die Glorious Glacier Ride 2027 dauert neun Tage: Start in Innsbruck am Freitag, 27. August, Ankunft in Chamonix am Samstag, 4. September. Die Route umfasst mehr als 750 Kilometer und über 16.000 Höhenmeter. Das vollständige Tagesprogramm folgt in Kürze. Du musst nicht alles fahren: Auch einzelne Etappen sind möglich, zum Beispiel die erste Etappe ab Innsbruck.",
     "question12": "Kann ich auch nur einen Teil der Glorious Glacier Ride fahren?",
     "answer12": "Ja, das geht. Idealerweise fährst du mindestens an den Gletschern Morteratsch, Rhône und Aletsch vorbei und besuchst die Mer de Glace in der Nähe von Chamonix.",
     "question13": "Was kostet die Teilnahme?",
-    "answer13": "Die Anmeldegebühr für die GGR beträgt 25 €. Du erhältst dann die GPX-Datei, den Tagesplan und eine persönliche Spendenseite auf der Website. Du erhältst außerdem die digitalen Druckvorlagen der Postkarten, die du an deine Unterstützer*innen senden kannst, und wirst in die Liste der Glorious Glacier Riders aufgenommen. <br><br><a href='mailto:joost@cycling4climate.nl?subject=interest%20in%20Glorious%20Glacier%20Ride'>Melden Sie sich bei uns</a>.",
+    "answer13": "Die Anmeldegebühr für die GGR beträgt 50 €. Du erhältst dann die GPX-Datei, den Tagesplan und eine persönliche Spendenseite auf der Website. Du erhältst außerdem die digitalen Druckvorlagen der Postkarten, die du an deine Unterstützer*innen senden kannst, und wirst in die Liste der Glorious Glacier Riders aufgenommen. <br><br><a href='/interest.html'>Melden Sie sich bei uns</a>.",
     "question14": "Mit welcher einfachen Maßnahme haben Gemeinden Einfluss?",
     "answer14": "Der Kampf gegen den Klimawandel erfordert wirkungsvolle Projekte, die den CO₂-Ausstoß drastisch reduzieren, sowie Maßnahmen, die Verhaltensänderungen bewirken. Laut dem IPCC hängen <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40–70 % der Reduktionsaufgabe</a> davon ab. Häufiger Radfahren statt Autofahren ist eine solche Verhaltensänderung. Ebenso wie der Stopp fossiler Werbung.<br><br> Es ist ganz einfach: Mehr Werbung für fossile Produkte bedeutet mehr Nutzung fossiler Brennstoffe und mehr Schaden für das Klima. Daher ist es entscheidend, dass Gemeinden <a href='https://www.worldwithoutfossilads.org/' target='_blank'>ein Verbot fossiler Werbung</a> in öffentlichen Räumen wie Bushaltestellen, Verkehrsschildern und Gebäuden einführen."
   },
@@ -263,6 +260,45 @@
     "updates": "Updates | Glorious Glacier Ride",
     "colToAction": "Col to Action | Glorious Glacier Ride",
     "signup": "Anmeldung Chamonix | Glorious Glacier Ride",
-    "payment": "Anmeldung & Zahlung Chamonix | Glorious Glacier Ride"
+    "payment": "Anmeldung & Zahlung Chamonix | Glorious Glacier Ride",
+    "interest": "Interessenformular | Glorious Glacier Ride"
+  },
+  "interest": {
+    "metaTitle": "Interessenformular | Glorious Glacier Ride",
+    "h1": "Fahr 2027 mit",
+    "date": "Innsbruck – Chamonix<br>27. August – 4. September 2027",
+    "intro": "Möchtest du 2027 die Glorious Glacier Ride fahren? Fülle das Formular aus, dann melden wir uns bald mit weiteren Informationen zum Programm und zur Anmeldung.",
+    "requiredNote": "Mit * markierte Felder sind Pflichtfelder.",
+    "firstName": "Vorname *",
+    "lastName": "Nachname *",
+    "email": "E-Mail-Adresse *",
+    "phone": "Telefonnummer",
+    "city": "Wohnort",
+    "country": "Land *",
+    "birthYear": "Geburtsjahr",
+    "participation": "Wie möchtest du teilnehmen? *",
+    "participationPeloton": "🚴 Mit dem Peloton (27. August – 4. September 2027)",
+    "participationSelf": "🗺️ Selbstständig, wann es mir passt",
+    "motivation": "Warum möchtest du die Glorious Glacier Ride fahren?",
+    "source": "Wie hast du von der Glorious Glacier Ride erfahren?",
+    "sourceChoose": "Bitte auswählen",
+    "sourceSocial": "Social Media",
+    "sourceFriends": "Über Freunde, Familie oder Kollegen",
+    "sourceC4C": "Cycling 4 Climate (Newsletter, Website, Fahrt)",
+    "sourceMedia": "Nachrichten oder Medien",
+    "sourceSearch": "Suchmaschine",
+    "sourceEvent": "Bei einer Veranstaltung",
+    "sourceOther": "Sonstiges",
+    "submit": "Absenden",
+    "success": "Danke für dein Interesse! Wir melden uns bald bei dir. Du erhältst eine Bestätigung per E-Mail.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuche es erneut oder schreibe an joost@cycling4climate.nl."
+  },
+  "thankYou": {
+    "metaTitle": "Danke | Glorious Glacier Ride",
+    "h1": "Danke für dein Interesse!",
+    "body": "Wir melden uns bei dir, sobald die Pläne für die Glorious Glacier Ride 2027 konkreter sind.",
+    "email": "Du erhältst außerdem eine Bestätigung per E-Mail.",
+    "ctaRoute": "Zur Route",
+    "ctaNewsletter": "E-Mail-Updates erhalten"
   }
 }

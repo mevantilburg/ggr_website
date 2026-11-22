@@ -23,19 +23,12 @@ async function loadRouteData(dataPath) {
 
 async function buildRouteVariants() {
     const configs = {
-        'ride-yourself': {
-            key: 'ride-yourself',
-            gpx: assetUrl('../data/Ride_vklein.gpx'),
-            waypoints: assetUrl('../data/waypoints.xml'),
-            dataPath: assetUrl('../data/route-data.js'),
-            mapLayerLabel: 'Ride Yourself'
-        },
-        'velo-tours': {
-            key: 'velo-tours',
+        'ggr': {
+            key: 'ggr',
             gpx: assetUrl('../data/Ride_velo.gpx'),
             waypoints: assetUrl('../data/waypoints_velo.xml'),
             dataPath: assetUrl('../data/route-data-velo.js'),
-            mapLayerLabel: 'Velo Tours'
+            mapLayerLabel: 'Glorious Glacier Ride'
         }
     };
 
@@ -53,7 +46,7 @@ const ROUTE_VARIANTS = await buildRouteVariants();
 
 console.log("Current language:", translator.getCurrentLanguage());
 
-let activeRouteKey = 'velo-tours';
+let activeRouteKey = 'ggr';
 let activeRouteData = ROUTE_VARIANTS[activeRouteKey].data;
 window.ROUTE_DATA = activeRouteData;
 let map;
@@ -64,7 +57,7 @@ let currentWaypointLayers = [];
 let connectorLayer;
 
 const ROUTE_CONNECTORS = {
-    'velo-tours': [
+    'ggr': [
         { from: [46.1000, 7.0728], to: [46.3183, 6.9683], label: 'Martigny – Aigle' }
     ]
 };
@@ -209,6 +202,37 @@ if (slider && img && dragLine) {
 
 
 
+const REST_DAY_LABEL = { en: 'rest day', nl: 'rustdag', de: 'Ruhetag', fr: 'jour de repos', it: 'giorno di riposo' };
+
+// Formats a stage date with weekday in the current site language, e.g. "Vrijdag 27 augustus"
+function formatStageDate(stats) {
+    if (!stats.day) return stats.date;
+    const lang = (document.documentElement.lang || 'en').slice(0, 2);
+    const date = new Date(`${stats.day}T12:00:00`);
+    let label = date.toLocaleDateString(lang, { weekday: 'long', day: 'numeric', month: 'long' });
+    label = label.charAt(0).toUpperCase() + label.slice(1);
+    return label;
+}
+
+const DAY_WORD = { en: 'day', nl: 'dag', de: 'Tag', fr: 'jour', it: 'giorno' };
+
+// "1st day", "1e dag", "1. Tag", "1er jour", "1° giorno" (+ " – rustdag" for rest days)
+function formatStageDay(dayNumber, stats) {
+    const lang = (document.documentElement.lang || 'en').slice(0, 2);
+    let suffix;
+    if (lang === 'nl') suffix = '<span class="superscript">e</span>';
+    else if (lang === 'de') suffix = '.';
+    else if (lang === 'fr') suffix = `<span class="superscript">${dayNumber === 1 ? 'er' : 'e'}</span>`;
+    else if (lang === 'it') suffix = '°';
+    else {
+        const suffixes = ['th', 'st', 'nd', 'rd'];
+        suffix = `<span class="superscript">${dayNumber % 10 < 4 && Math.floor(dayNumber / 10) !== 1 ? suffixes[dayNumber % 10] : suffixes[0]}</span>`;
+    }
+    let label = `${dayNumber}${suffix} <span class="normalscript">${DAY_WORD[lang] || DAY_WORD.en}</span>`;
+    if (stats && stats.restDay) label += ` <span class="normalscript">– ${REST_DAY_LABEL[lang] || REST_DAY_LABEL.en}</span>`;
+    return label;
+}
+
 // RouteRenderer class
 class RouteRenderer {
     static getDayOrdinal(day) {
@@ -243,8 +267,11 @@ class RouteRenderer {
          <div class="${className}" ${onclickAttr} ${dataAttr} style="${postcard ? 'cursor: pointer;' : ''}">
             <div class="day_label">
                 <img class="icon" src="img/day.svg" />
-                ${this.getDayOrdinal(day.id)}
-                <span data-i18n="cyclist.day" class="normalscript">day, </span><span> ${stats.date}</span>
+                ${formatStageDay(day.id, stats)}
+            </div>
+            <div class="day_label">
+                <img class="icon" src="img/day.svg" style="visibility:hidden" aria-hidden="true" />
+                <span>${formatStageDate(stats)}</span>
             </div>
             <div class="day_label">
                 <img class="icon" src="img/dist.svg" />
@@ -687,6 +714,14 @@ function startRouteExperience() {
         console.error('[Route] Failed to bootstrap route experience', error);
     }
 }
+
+// Re-render the stage list when the site language changes, so weekdays are translated
+let lastRenderedLang = document.documentElement.lang;
+new MutationObserver(() => {
+    if (document.documentElement.lang === lastRenderedLang) return;
+    lastRenderedLang = document.documentElement.lang;
+    try { initRouteExperience(); } catch (error) { console.error('[Route] Re-render after language change failed', error); }
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 
 if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
