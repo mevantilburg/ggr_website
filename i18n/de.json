@@ -51,10 +51,12 @@
   },
   "support": {
     "h2": "Mach mit!",
-    "description": "Die Glorious Glacier Ride zollt den Gletschern Tribut und macht auf das enorme Tempo aufmerksam, mit dem sie verschwinden. Schließen Sie sich unserem Peloton an und unterstützen Sie einen Teilnehmer! Sie können dies tun, indem Sie <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">eine oder mehrere Postkarten</a> kaufen. Diese werden während der Tour mit einer persönlichen Botschaft verschickt.<br><br>Mit Ihrem Kauf wird CO₂ aus der Luft entfernt, und zwar durch wirkungsvolle CO₂-Entfernungsprojekte. Während die Fahrer schwitzen, räumen Sie CO₂ auf!",
+    "intro": "<strong>Fahr 2027 mit!</strong> Vom 27. August bis 4. September 2027 fahren wir als Peloton von Innsbruck nach Chamonix. Du kannst die ganze Tour oder eine oder mehrere Etappen mitfahren oder die Route selbstständig fahren.",
+    "register": "Als Teilnehmer*in setzt du dich auch für das Klima ein: Du startest eine eigene Spendenkampagne, um CO₂ aus der Atmosphäre zu entfernen.",
+    "ctaRegister": "Jetzt anmelden",
     "events": "Möchten Sie an einer der besonderen Event-Rides teilnehmen? Erfahren Sie mehr über den <a href=\"/official-start-innsbruck.html\">Official Start in Innsbruck</a> und die <a href=\"/climate-ride-chamonix.html\">Official Finish Chamonix</a>.",
-    "register": "Möchten Sie selbst (teilweise) an Glorious Glacier Ride teilnehmen und Ihre eigene CO₂-Senkungskampagne starten? <a href='/interest.html'>Melden Sie sich bei uns</a>.",
-    "details": "Eine ausführlichere Beschreibung der Glorious Glacier Ride, einschließlich GPS-Dateien, finden Sie auf der <a href='/route.html'>Routenseite"
+    "details": "Eine ausführlichere Beschreibung der Glorious Glacier Ride, einschließlich GPS-Dateien, finden Sie auf der <a href='/route.html'>Routenseite</a>.",
+    "description": "<strong>Du fährst nicht mit, möchtest aber etwas beitragen?</strong> Unterstütze eine*n Teilnehmer*in, indem du <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">eine oder mehrere Postkarten</a> kaufst. Diese werden während der Tour mit einer persönlichen Nachricht verschickt. Mit deinem Kauf wird CO₂ durch wirkungsvolle CO₂-Entnahmeprojekte aus der Atmosphäre entfernt. Während die Fahrer*innen schwitzen, räumst du CO₂ auf!"
   },
   "info": {
     "h2": "Unterstützt durch",
@@ -224,7 +226,7 @@
     "question12": "Kann ich auch nur einen Teil der Glorious Glacier Ride fahren?",
     "answer12": "Ja, das geht. Idealerweise fährst du mindestens an den Gletschern Morteratsch, Rhône und Aletsch vorbei und besuchst die Mer de Glace in der Nähe von Chamonix.",
     "question13": "Was kostet die Teilnahme?",
-    "answer13": "Die Anmeldegebühr für die GGR beträgt 50 €. Du erhältst dann die GPX-Datei, den Tagesplan und eine persönliche Spendenseite auf der Website. Du erhältst außerdem die digitalen Druckvorlagen der Postkarten, die du an deine Unterstützer*innen senden kannst, und wirst in die Liste der Glorious Glacier Riders aufgenommen. <br><br><a href='/interest.html'>Melden Sie sich bei uns</a>.",
+    "answer13": "<strong>Organisierte Tour mit dem Peloton:</strong> Die Kosten werden noch festgelegt und stehen voraussichtlich Anfang 2027 fest.<br><br><strong>Individuell fahren:</strong> Die Anmeldegebühr beträgt 50 €. Du erhältst dann die GPX-Datei, den Tagesplan und eine persönliche Spendenseite auf der Website. Du erhältst außerdem die digitalen Druckvorlagen der Postkarten, die du an deine Unterstützer*innen senden kannst, und wirst in die Liste der Glorious Glacier Riders aufgenommen.<br><br><a href='/interest.html'>Melden Sie sich bei uns</a>.",
     "question14": "Mit welcher einfachen Maßnahme haben Gemeinden Einfluss?",
     "answer14": "Der Kampf gegen den Klimawandel erfordert wirkungsvolle Projekte, die den CO₂-Ausstoß drastisch reduzieren, sowie Maßnahmen, die Verhaltensänderungen bewirken. Laut dem IPCC hängen <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40–70 % der Reduktionsaufgabe</a> davon ab. Häufiger Radfahren statt Autofahren ist eine solche Verhaltensänderung. Ebenso wie der Stopp fossiler Werbung.<br><br> Es ist ganz einfach: Mehr Werbung für fossile Produkte bedeutet mehr Nutzung fossiler Brennstoffe und mehr Schaden für das Klima. Daher ist es entscheidend, dass Gemeinden <a href='https://www.worldwithoutfossilads.org/' target='_blank'>ein Verbot fossiler Werbung</a> in öffentlichen Räumen wie Bushaltestellen, Verkehrsschildern und Gebäuden einführen."
   },

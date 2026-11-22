@@ -51,10 +51,12 @@
   },
   "support": {
     "h2": "Doe mee",
-    "description": "De Glorious Glacier Ride brengt een ode aan de gletsjers en vraagt aandacht voor het enorme tempo waarop ze verdwijnen. Sluit je aan bij ons peloton en steun een deelnemer! Dit doe je door <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">één of meer ansichtkaarten</a> te kopen. Deze worden tijdens de tocht met een persoonlijke boodschap verstuurd.<br><br>Met je aankoop wordt CO₂ uit de lucht gehaald via impactvolle CO₂ verwijderingsprojecten. Terwijl de renners zweten, ruim jij CO₂ op!",
+    "intro": "<strong>Fiets mee in 2027!</strong> Van 27 augustus tot en met 4 september 2027 fietsen we met een peloton van Innsbruck naar Chamonix. Je kunt de hele tocht meefietsen of een of meer etappes, of de route op eigen gelegenheid fietsen.",
+    "register": "Als deelnemer zet je je ook in voor het klimaat: je start een eigen inzamelcampagne om CO₂ uit de lucht te halen.",
+    "ctaRegister": "Schrijf je in",
     "events": "Wil je meedoen aan een van de speciale event rides? Lees meer over de <a href=\"/official-start-innsbruck.html\">Official Start in Innsbruck</a> en de <a href=\"/climate-ride-chamonix.html\">Official Finish Chamonix</a>.",
-    "register": "Wil je zelf (een deel van) de Glorious Glacier Ride fietsen en een eigen CO₂ verwijderingscampagne starten? <a href='/interest.html'>Laat het ons weten</a>.",
-    "details": "Een meer gedetailleerde beschrijving van de Glorious Glacier Ride, inclusief GPS-bestanden, is te vinden op de <a href='/route.html'>Routepagina"
+    "details": "Een meer gedetailleerde beschrijving van de Glorious Glacier Ride, inclusief GPS-bestanden, is te vinden op de <a href='/route.html'>Routepagina</a>.",
+    "description": "<strong>Fiets je niet mee, maar wil je wel bijdragen?</strong> Steun een deelnemer door <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">één of meer ansichtkaarten</a> te kopen. Deze worden tijdens de tocht met een persoonlijke boodschap verstuurd. Met je aankoop wordt CO₂ uit de lucht gehaald via impactvolle CO₂-verwijderingsprojecten. Terwijl de renners zweten, ruim jij CO₂ op!"
   },
   "info": {
     "h2": "Ondersteund door",
@@ -224,7 +226,7 @@
     "question12": "Kan ik ook een deel van de Glorious Glacier Ride rijden?",
     "answer12": "Ja, dat kan. Idealiter rijd je langs ten minste de Morteratsch, Rhône, Aletsch en Trient gletsjers, en bezoek je de Mer de Glace nabij Chamonix.",
     "question13": "Wat kost deelname?",
-    "answer13": "Het inschrijfgeld voor de GGR bedraagt € 50. Je ontvangt dan het GPX-bestand, de dagplanning en een persoonlijke inzamelpagina op de website. Daarnaast ontvang je de ansichtkaarten die je naar je supporters kunt sturen, en word je opgenomen in de lijst van Glorious Glacier Riders. <br><br> <a href='/interest.html'>Laat het ons weten</a>.",
+    "answer13": "<strong>Georganiseerde tocht met het peloton:</strong> de kosten hiervan worden nog bepaald en zijn waarschijnlijk begin 2027 bekend.<br><br><strong>Individueel fietsen:</strong> het inschrijfgeld bedraagt € 50. Je ontvangt dan het GPX-bestand, de dagplanning en een persoonlijke inzamelpagina op de website. Daarnaast ontvang je de ansichtkaarten die je naar je supporters kunt sturen, en word je opgenomen in de lijst van Glorious Glacier Riders.<br><br><a href='/interest.html'>Laat het ons weten</a>.",
     "question14": "Met welke eenvoudige maatregel hebben gemeentes invloed?",
     "answer14": "De strijd tegen klimaatverandering vraagt om impactvolle projecten die op drastische wijze de CO₂ reduceren én beleid dat gedragsverandering teweegbrengt. Volgens het IPCC is namelijk <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40-70% van de reductieopgave</a> daarvan afhankelijk. Vaker fietsen in plaats van autorijden is zo’n gedragsverandering. Net als het stoppen met fossiele reclame.<br><br> Het is heel eenvoudig: meer advertenties voor fossiele producten betekent meer gebruik van fossiele brandstoffen en meer schade aan het klimaat. Het is daarom essentieel dat gemeenten <a href='https://www.worldwithoutfossilads.org/' target='_blank'>een verbod op fossiele reclame</a> instellen in hun openbare ruimtes, zoals bushaltes, verkeersborden en op gebouwen."
   },

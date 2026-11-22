@@ -51,10 +51,12 @@
   },
   "support": {
     "h2": "Join",
-    "description": "The Glorious Glacier Ride pays tribute to the glaciers and draws attention to the enormous rate at which they are disappearing. Join our peloton and support a participant! You can do this by purchasing <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">one or more postcards</a>. These will be sent during the trip with a personal message.<br><br>With your purchase, CO₂ is removed from the atmosphere through impactful CO₂ removal projects. While the riders sweat, you clean up CO₂!",
+    "intro": "<strong>Ride along in 2027!</strong> From 27 August to 4 September 2027 we ride as a peloton from Innsbruck to Chamonix. You can join for the full ride or for one or more stages, or cycle the route on your own.",
+    "register": "As a participant you also take climate action: you start your own fundraising campaign to remove CO₂ from the atmosphere.",
+    "ctaRegister": "Register now",
     "events": "Want to join one of the special event rides? Read more about the <a href=\"/official-start-innsbruck.html\">Official Start in Innsbruck</a> and the <a href=\"/climate-ride-chamonix.html\">Official Finish Chamonix</a>.",
-    "register": "Do you want to ride (a part of) the Glorious Glacier Ride yourself and start your own Carbon-Sinking campaign? <a href='/interest.html'>Let us know</a>.",
-    "details": "A more detailed description of the Glorious Glacier Ride, including GPS files, can be found on the <a href='/route.html'>Route Page"
+    "details": "A more detailed description of the Glorious Glacier Ride, including GPS files, can be found on the <a href='/route.html'>Route Page</a>.",
+    "description": "<strong>Not riding, but want to contribute?</strong> Support a participant by purchasing <a href=\"#\" onclick=\"openFirstPostcard(); return false;\">one or more postcards</a>. These will be sent during the ride with a personal message. With your purchase, CO₂ is removed from the atmosphere through impactful CO₂ removal projects. While the riders sweat, you clean up CO₂!"
   },
   "info": {
     "h2": "Supported by",
@@ -225,7 +227,7 @@
     "question12": "Can I also ride part of the Glorious Glacier Ride?",
     "answer12": "Yes, you can. Ideally, you ride past at least the Morteratsch, Rhône, Aletsch and Trient glaciers, and visit the Mer de Glace near Chamonix.",
     "question13": "What is the cost of participation?",
-    "answer13": "The registration fee for the GGR is €50. You then receive the GPX file, the daily schedule, and a personal fundraising page on the website. You will also receive the postcards to send to your supporters, and you will be included in the list of Glorious Glacier Riders. <br><br><a href='/interest.html'>Let us know</a>.",
+    "answer13": "<strong>Organised ride with the peloton:</strong> the costs are still being determined and will probably be known in early 2027.<br><br><strong>Riding individually:</strong> the registration fee is €50. You then receive the GPX file, the daily schedule, and a personal fundraising page on the website. You will also receive the postcards to send to your supporters, and you will be included in the list of Glorious Glacier Riders.<br><br><a href='/interest.html'>Let us know</a>.",
     "question14": "With which simple measure do municipalities have influence?",
     "answer14": "The fight against climate change requires impactful projects that drastically reduce CO₂ and policies that bring about behavioral change. According to the IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40–70% of the reduction effort</a> depends on this. Cycling more often instead of driving is one such behavioral change. Just like stopping fossil advertising.<br><br> It’s very simple: more advertising for fossil products means more use of fossil fuels and more damage to the climate. It is therefore essential that municipalities introduce <a href='https://www.worldwithoutfossilads.org/' target='_blank'>a ban on fossil advertising</a> in their public spaces, such as bus stops, traffic signs, and buildings."
   },
