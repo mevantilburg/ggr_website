@@ -436,7 +436,7 @@ const ROUTE_DATA = {
         {
             "id": 9,
             "location": {
-                "city": "Aigle - UCI",
+                "city": "Nax",
                 "country": "ch"
             },
             "stats": {

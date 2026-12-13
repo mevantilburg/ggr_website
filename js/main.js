@@ -57,9 +57,7 @@ let currentWaypointLayers = [];
 let connectorLayer;
 
 const ROUTE_CONNECTORS = {
-    'ggr': [
-        { from: [46.1000, 7.0728], to: [46.3183, 6.9683], label: 'Martigny – Aigle' }
-    ]
+    'ggr': []
 };
 let waypointFetchController = null;
 let currentPostcardIndex = 0;
