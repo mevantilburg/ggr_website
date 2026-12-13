@@ -22,7 +22,8 @@
     "eventChamonix": "Official Finish Chamonix",
     "cols": "Cols",
     "photos": "Photos",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "downloads": "Télécharger"
   },
   "why": {
     "h2": "Pourquoi",
@@ -317,5 +318,16 @@
     "reports2025": "Lisez aussi les <a href='/updates.html'>comptes rendus quotidiens de 2025</a>.",
     "homeH2": "Photos des éditions précédentes",
     "homeText": "Revivez la Glorious Glacier Ride 2025 et 2026 en photos !"
+  },
+  "downloads": {
+    "metaTitle": "Téléchargements | Glorious Glacier Ride",
+    "h1": "Téléchargements",
+    "intro": "Présentations et documents sur la Glorious Glacier Ride, à télécharger et partager librement.",
+    "hPartners": "Pour les partenaires",
+    "partnerEnTitle": "Proposition de partenariat 2027",
+    "partnerEnMeta": "Anglais · PDF · 11 diapositives · 7 Mo",
+    "partnerFrTitle": "Proposition de partenariat 2027",
+    "partnerFrMeta": "Français · PDF · 11 diapositives · 7 Mo",
+    "button": "Télécharger le PDF"
   }
 }
