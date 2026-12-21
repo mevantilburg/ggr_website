@@ -350,11 +350,11 @@
   "home": {
     "ride": "Fahr mit",
     "countries": "durch vier Länder",
-    "climb": "Anstieg",
+    "climb": "Anstieg über 11 Pässe",
     "days": "9 Tage",
     "daysText": "acht Etappen, ein Ruhetag",
     "riders": "50 Leute",
-    "ridersText": "aus ganz Europa sind unser Ziel",
+    "ridersText": "aus ganz Europa",
     "whyTitle": "Sieh, was wir verlieren",
     "whyLead": "Die Alpengletscher haben in den letzten 25 Jahren fast 40 % ihres Volumens verloren.",
     "compare": "Vergleiche den Gletscher 1920–1940 und 2022",
@@ -389,7 +389,12 @@
     "language": "Sprache",
     "newsletter": "Newsletter",
     "press": "Für die Presse",
-    "reports": "Tagesberichte 2025"
+    "reports": "Tagesberichte 2025",
+    "fameTitle": "Hall of Fame",
+    "fameText": "Diese Radfahrenden sind die Glorious Glacier Ride 2025 und 2026 gefahren und haben Geld für den Klimaschutz gesammelt. Danke!",
+    "fameHome": "Lerne die Fahrerinnen und Fahrer von 2025 und 2026 kennen: Sie sind an den Gletschern vorbeigeradelt und haben Geld für den Klimaschutz gesammelt.",
+    "fameButton": "Lies die Geschichten früherer Teilnehmender",
+    "fameMeta": "Hall of Fame | Glorious Glacier Ride"
   },
   "supportPage": {
     "metaTitle": "Unterstützen | Glorious Glacier Ride",
@@ -399,5 +404,17 @@
     "secure": "Sichere Zahlung über Mollie: iDEAL, Karte und mehr",
     "scan": "Oder scanne mit deiner Handykamera",
     "about": "Cycling 4 Climate ist eine 2019 gegründete, gemeinnützige und wirkungsorientierte Stiftung aus den Niederlanden. Die Glorious Glacier Ride führt über 825 km und 16.057 Höhenmeter von Innsbruck nach Chamonix, vorbei an mehreren schwindenden Gletschern."
+  },
+  "fame": {
+    "all": "Alle",
+    "donations": "Spenden",
+    "raised": "gesammelt",
+    "story": "Warum ich fahre",
+    "messages": "Nachrichten der Unterstützer*innen",
+    "anonymous": "Anonym",
+    "support": "Diese Person unterstützen",
+    "back": "Zurück zur Hall of Fame",
+    "notFound": "Diese Person haben wir nicht gefunden.",
+    "archived": "Die Spendenaktionen von 2025 und 2026 sind abgeschlossen. Ab Juni kommen die Fahrerinnen und Fahrer von 2027 dazu."
   }
 }

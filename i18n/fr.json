@@ -350,11 +350,11 @@
   "home": {
     "ride": "Participer",
     "countries": "à travers quatre pays",
-    "climb": "de dénivelé",
+    "climb": "de dénivelé sur 11 cols",
     "days": "9 jours",
     "daysText": "huit étapes, un jour de repos",
     "riders": "50 cyclistes",
-    "ridersText": "de toute l'Europe, c'est notre objectif",
+    "ridersText": "de toute l'Europe",
     "whyTitle": "Regardons ce que nous perdons",
     "whyLead": "Les glaciers alpins ont perdu près de 40 % de leur volume au cours des 25 dernières années.",
     "compare": "Comparer le glacier en 1920–1940 et en 2022",
@@ -389,7 +389,12 @@
     "language": "Langue",
     "newsletter": "Newsletter",
     "press": "Presse",
-    "reports": "Récits des étapes 2025"
+    "reports": "Récits des étapes 2025",
+    "fameTitle": "Tableau d'honneur",
+    "fameText": "Ces cyclistes ont roulé la Glorious Glacier Ride en 2025 et 2026 et ont collecté des fonds pour l'action climatique. Merci !",
+    "fameHome": "Découvrez les cyclistes de 2025 et 2026 : ils ont roulé le long des glaciers et collecté des fonds pour l'action climatique.",
+    "fameButton": "Découvrez les histoires des anciens participants",
+    "fameMeta": "Tableau d'honneur | Glorious Glacier Ride"
   },
   "supportPage": {
     "metaTitle": "Soutenir | Glorious Glacier Ride",
@@ -399,5 +404,17 @@
     "secure": "Paiement sécurisé via Mollie : iDEAL, carte et plus",
     "scan": "Ou scannez avec l'appareil photo de votre téléphone",
     "about": "Cycling 4 Climate est une fondation néerlandaise à but non lucratif mais à impact, créée en 2019. La Glorious Glacier Ride emmène les cyclistes d'Innsbruck à Chamonix : 825 km et 16 057 mètres de dénivelé, le long de plusieurs glaciers en recul."
+  },
+  "fame": {
+    "all": "Tous",
+    "donations": "dons",
+    "raised": "collectés",
+    "story": "Pourquoi je roule",
+    "messages": "Messages des soutiens",
+    "anonymous": "Anonyme",
+    "support": "Soutenir ce cycliste",
+    "back": "Retour au tableau d'honneur",
+    "notFound": "Nous n'avons pas trouvé ce cycliste.",
+    "archived": "Les collectes de 2025 et 2026 sont terminées. À partir de juin, les cyclistes de 2027 les rejoindront ici."
   }
 }

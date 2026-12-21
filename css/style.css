@@ -126,8 +126,11 @@ details.q:last-of-type{border-bottom:1px solid #08306b40}
 #stage{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.75fr) minmax(0,1.5fr);gap:clamp(20px,3vw,48px);background:var(--blue);color:#fff;padding:clamp(24px,3vw,44px);min-height:300px}
 #stage .numbers{margin-top:20px}
 #stage .cards{display:flex;justify-content:flex-end;align-items:center}
-#stage .cards img{width:min(300px,56%);box-shadow:0 6px 18px #08306b80;transform:rotate(2.5deg)}
-#stage .cards img:first-child:not(:last-child){transform:rotate(-3.5deg);margin-right:-24px}
+#stage .cards>*{width:min(300px,51%);box-shadow:0 6px 18px #08306b80}
+#stage .cards>img{transform:rotate(-3.5deg);margin-right:-6px}
+#stage figure{margin:0;padding:8px 8px 6px;background:#fff;color:var(--sapphire);transform:rotate(2.5deg)}
+#stage figure img{display:block;width:100%;height:auto}
+#stage figcaption{font-size:12px;line-height:1.3;padding-top:5px}
 #stage h3{font-size:clamp(25px,2.8vw,38px)}
 #stage p b{font-size:28px;line-height:1.2;display:block}
 #stage ul{margin:6px 0 0;padding:0;list-style:none}
@@ -768,3 +771,39 @@ details.q:last-of-type{border-bottom:1px solid #08306b40}
 .permalink{position:static}
 .blog_metaline{white-space:normal;min-width:0}
 @media(max-width:760px){.page_head .credit{top:0;bottom:auto}}
+
+/* Hall of fame (js/fame.js): riders of earlier editions, from our own copy of their Supporta pages */
+.fame .lead{margin:18px 0 clamp(28px,3vw,40px)}
+.fame .actions{margin-top:clamp(28px,3vw,40px)}
+.fame_teaser,.fame_grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.fame_card{display:flex;flex-direction:column;background:#fff;color:var(--sapphire);text-decoration:none;box-shadow:0 2px 10px #08306b1f;transition:box-shadow .15s,transform .15s}
+.fame_card:hover{box-shadow:0 8px 22px #08306b40;transform:translateY(-2px)}
+.fame_card img,.fame .no_photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--vapor)}
+.fame_card .txt{display:flex;flex-direction:column;gap:2px;padding:14px 16px 16px}
+.fame_card b{font-size:19px;line-height:1.25}
+.fame_card small{font-size:14px;color:#08306bb3}
+.fame_card .raised{margin-top:8px;font-weight:700;font-size:18px;color:var(--blue)}
+.fame_filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:clamp(24px,3vw,36px)}
+.fame_filter button{min-height:44px;padding:8px 20px;border:2px solid var(--sapphire);background:#fff;color:var(--sapphire);font:700 16px/1 Poppins,Arial,sans-serif;cursor:pointer}
+.fame_filter button[aria-pressed="true"],.fame_filter button:hover{background:var(--sapphire);color:#fff}
+.fame .note{margin-top:clamp(28px,3vw,40px);font-size:15px;color:#08306bb3}
+.fame.rider .wrap{max-width:980px}
+.fame.rider .back{margin:0 0 24px}
+.fame.rider .back a{color:var(--blue);font-weight:700;text-decoration:none}
+.fame_head{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.fame_head img,.fame_head .no_photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;box-shadow:0 6px 18px #08306b40}
+.fame_head h1{font-size:clamp(32px,4vw,52px);line-height:1.1;margin:0}
+.fame_head .edition{margin:6px 0 18px;color:#08306bb3}
+.fame_head .stats{display:flex;gap:32px;margin:0 0 22px}
+.fame_head .stats span{display:flex;flex-direction:column}
+.fame_head .stats b{font-size:clamp(26px,3vw,36px);color:var(--blue);line-height:1.1}
+.fame_story,.fame_messages{margin-top:clamp(40px,5vw,64px)}
+.fame_story h2,.fame_messages h2{font-size:clamp(24px,2.6vw,32px);margin:0 0 16px}
+.fame_story p{max-width:42em;margin:0 0 14px;overflow-wrap:anywhere}
+.fame_messages ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fame_messages li{background:var(--vapor);padding:14px 18px}
+.fame_messages li b{display:block;color:var(--sapphire)}
+.fame_messages time{display:block;font-size:13px;color:#08306b99}
+.fame_messages li p{margin:8px 0 0;overflow-wrap:anywhere}
+@media (max-width:860px){.fame_teaser,.fame_grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fame_head,.fame_messages ul{grid-template-columns:1fr}}
+@media (max-width:520px){.fame_grid{grid-template-columns:1fr}.fame_teaser{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fame_teaser .txt{padding:8px 8px 10px}.fame_teaser b{font-size:14px}.fame_teaser small{display:none}}

@@ -4,10 +4,11 @@ const ROUTE_DATA = {
             "id": 1,
             "location": {
                 "city": "Innsbruck",
-                "country": "at",
-                "card": "innsbruck"
+                "country": "at"
             },
             "stats": {
+                "photo": "innsbruck",
+                "photoCaption": "Innsbruck, 2026",
                 "date": "Aug 27",
                 "distance": 138,
                 "elevation": 1567,
@@ -68,14 +69,15 @@ const ROUTE_DATA = {
                 "country": "it"
             },
             "stats": {
+                "photo": "stelvio",
+                "photoCaption": "Passo di Stelvio, 2025",
                 "date": "Aug 28",
                 "distance": 109,
                 "elevation": 3400,
                 "points": [
                     {
                         "name": "Madatsch Glacier",
-                        "type": "glacier",
-                        "card": "madatsch"
+                        "type": "glacier"
                     },
                     {
                         "name": "Passo di Stelvio",
@@ -114,6 +116,8 @@ const ROUTE_DATA = {
                 "country": "it"
             },
             "stats": {
+                "photo": "morteratsch",
+                "photoCaption": "Morteratsch Glacier, 2025",
                 "date": "Aug 29",
                 "distance": 115,
                 "elevation": 1979,
@@ -183,6 +187,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "oberalp",
+                "photoCaption": "Oberalppass, 2025",
                 "date": "Aug 30",
                 "distance": 98,
                 "elevation": 1856,
@@ -220,6 +226,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "belvedere",
+                "photoCaption": "Rhône Glacier, 2025",
                 "date": "Aug 31",
                 "distance": 89,
                 "elevation": 1210,
@@ -230,8 +238,7 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Rhône Glacier",
-                        "type": "glacier",
-                        "card": "rhone"
+                        "type": "glacier"
                     },
                     {
                         "name": "Hotel Belvedere",
@@ -286,6 +293,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "aletsch",
+                "photoCaption": "Aletsch Glacier, 2025",
                 "date": "Sept 1 - rest day",
                 "day": "2027-09-01",
                 "restDay": true,
@@ -339,6 +348,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "zermatt",
+                "photoCaption": "Zermatt, 2025",
                 "date": "Sept 2",
                 "day": "2027-09-02",
                 "distance": 82,
@@ -395,6 +406,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "moiry",
+                "photoCaption": "Lac de Moiry, 2025",
                 "date": "Sept 3",
                 "distance": 102,
                 "elevation": 2796,
@@ -451,6 +464,8 @@ const ROUTE_DATA = {
                 "country": "ch"
             },
             "stats": {
+                "photo": "chamonix",
+                "photoCaption": "Col des Montets, 2026",
                 "date": "Sept 4",
                 "distance": 92,
                 "elevation": 1789,
@@ -470,8 +485,7 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Mer de Glace",
-                        "type": "glacier",
-                        "card": "merdeglace"
+                        "type": "glacier"
                     }
                 ],
                 "day": "2027-09-04"

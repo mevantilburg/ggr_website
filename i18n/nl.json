@@ -350,11 +350,11 @@
   "home": {
     "ride": "Fiets mee",
     "countries": "door vier landen",
-    "climb": "klimmen",
+    "climb": "klimmen over 11 cols",
     "days": "9 dagen",
     "daysText": "acht etappes, één rustdag",
     "riders": "50 fietsers",
-    "ridersText": "uit heel Europa is ons doel",
+    "ridersText": "uit heel Europa",
     "whyTitle": "Zie wat we verliezen",
     "whyLead": "De Alpengletsjers verloren in de afgelopen 25 jaar bijna 40% van hun volume.",
     "compare": "Vergelijk de gletsjer in 1920–1940 en 2022",
@@ -389,7 +389,12 @@
     "language": "Taal",
     "newsletter": "Nieuwsbrief",
     "press": "Voor de pers",
-    "reports": "Dagverslagen 2025"
+    "reports": "Dagverslagen 2025",
+    "fameTitle": "Hall of fame",
+    "fameText": "Deze fietsers reden de Glorious Glacier Ride in 2025 en 2026 en haalden geld op voor klimaatactie. Dank jullie wel!",
+    "fameHome": "Maak kennis met de fietsers van 2025 en 2026: ze fietsten langs de gletsjers en haalden geld op voor klimaatactie.",
+    "fameButton": "Lees de verhalen van eerdere deelnemers",
+    "fameMeta": "Hall of fame | Glorious Glacier Ride"
   },
   "supportPage": {
     "metaTitle": "Steun ons | Glorious Glacier Ride",
@@ -399,5 +404,17 @@
     "secure": "Veilig betalen via Mollie: iDEAL, creditcard en meer",
     "scan": "Of scan met de camera van je telefoon",
     "about": "Cycling 4 Climate is een Nederlandse non-profit maar impactgerichte stichting, opgericht in 2019. De Glorious Glacier Ride voert fietsers over 825 km en 16.057 hoogtemeters van Innsbruck naar Chamonix, langs gletsjers die zich terugtrekken."
+  },
+  "fame": {
+    "all": "Alle",
+    "donations": "donaties",
+    "raised": "opgehaald",
+    "story": "Waarom ik fiets",
+    "messages": "Berichten van supporters",
+    "anonymous": "Anoniem",
+    "support": "Steun deze fietser",
+    "back": "Terug naar de hall of fame",
+    "notFound": "We konden deze fietser niet vinden.",
+    "archived": "De inzamelacties van 2025 en 2026 zijn afgerond. Vanaf juni komen de fietsers van 2027 erbij."
   }
 }

@@ -350,11 +350,11 @@
   "home": {
     "ride": "Partecipa",
     "countries": "attraverso quattro Paesi",
-    "climb": "di dislivello",
+    "climb": "di dislivello su 11 passi",
     "days": "9 giorni",
     "daysText": "otto tappe, un giorno di riposo",
     "riders": "50 ciclisti",
-    "ridersText": "da tutta Europa: è il nostro obiettivo",
+    "ridersText": "da tutta Europa",
     "whyTitle": "Guarda che cosa stiamo perdendo",
     "whyLead": "I ghiacciai alpini hanno perso quasi il 40% del loro volume negli ultimi 25 anni.",
     "compare": "Confronta il ghiacciaio nel 1920–1940 e nel 2022",
@@ -389,7 +389,12 @@
     "language": "Lingua",
     "newsletter": "Newsletter",
     "press": "Per la stampa",
-    "reports": "Resoconti 2025"
+    "reports": "Resoconti 2025",
+    "fameTitle": "Albo d'oro",
+    "fameText": "Questi ciclisti hanno pedalato la Glorious Glacier Ride nel 2025 e nel 2026 e hanno raccolto fondi per l'azione per il clima. Grazie!",
+    "fameHome": "Conosci i ciclisti del 2025 e del 2026: hanno pedalato lungo i ghiacciai e raccolto fondi per l'azione per il clima.",
+    "fameButton": "Scopri le storie dei partecipanti delle edizioni precedenti",
+    "fameMeta": "Albo d'oro | Glorious Glacier Ride"
   },
   "supportPage": {
     "metaTitle": "Sostienici | Glorious Glacier Ride",
@@ -399,5 +404,17 @@
     "secure": "Pagamento sicuro tramite Mollie: iDEAL, carta e altro",
     "scan": "Oppure inquadra con la fotocamera del telefono",
     "about": "Cycling 4 Climate è una fondazione olandese senza scopo di lucro ma con impatto, nata nel 2019. La Glorious Glacier Ride porta i ciclisti da Innsbruck a Chamonix: 825 km e 16.057 metri di dislivello, lungo diversi ghiacciai in ritiro."
+  },
+  "fame": {
+    "all": "Tutti",
+    "donations": "donazioni",
+    "raised": "raccolti",
+    "story": "Perché pedalo",
+    "messages": "Messaggi dei sostenitori",
+    "anonymous": "Anonimo",
+    "support": "Sostieni questo ciclista",
+    "back": "Torna all'albo d'oro",
+    "notFound": "Non abbiamo trovato questo ciclista.",
+    "archived": "Le raccolte fondi del 2025 e del 2026 sono concluse. Da giugno si aggiungeranno qui i ciclisti del 2027."
   }
 }

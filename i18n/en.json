@@ -350,11 +350,11 @@
   "home": {
     "ride": "Ride along",
     "countries": "across four countries",
-    "climb": "of climbing",
+    "climb": "climbing 11 cols",
     "days": "9 days",
     "daysText": "eight stages, one rest day",
     "riders": "50 riders",
-    "ridersText": "from all over Europe is our goal",
+    "ridersText": "from all over Europe",
     "whyTitle": "Face what we are losing",
     "whyLead": "Alpine glaciers have lost almost 40% of their volume in the past 25 years.",
     "compare": "Compare the glacier in 1920–1940 and 2022",
@@ -389,7 +389,12 @@
     "language": "Language",
     "newsletter": "Newsletter",
     "press": "For press",
-    "reports": "Stage reports 2025"
+    "reports": "Stage reports 2025",
+    "fameTitle": "Hall of fame",
+    "fameText": "These riders cycled the Glorious Glacier Ride in 2025 and 2026 and raised money for climate action. Thank you!",
+    "fameHome": "Meet the riders of 2025 and 2026: they cycled past the glaciers and raised money for climate action.",
+    "fameButton": "Check out the stories of earlier participants",
+    "fameMeta": "Hall of fame | Glorious Glacier Ride"
   },
   "supportPage": {
     "metaTitle": "Support | Glorious Glacier Ride",
@@ -399,5 +404,17 @@
     "secure": "Secure payment via Mollie: iDEAL, cards and more",
     "scan": "Or scan with your phone's camera",
     "about": "Cycling 4 Climate is a Dutch not-for-profit but for-impact foundation, founded in 2019. The Glorious Glacier Ride takes riders 825 km from Innsbruck to Chamonix, with 16,057 metres of climbing, past several retreating glaciers."
+  },
+  "fame": {
+    "all": "All",
+    "donations": "donations",
+    "raised": "raised",
+    "story": "Why I ride",
+    "messages": "Messages from supporters",
+    "anonymous": "Anonymous",
+    "support": "Support this rider",
+    "back": "Back to the hall of fame",
+    "notFound": "We couldn't find this rider.",
+    "archived": "The 2025 and 2026 fundraising campaigns are complete. From June, the riders of 2027 will join them here."
   }
 }

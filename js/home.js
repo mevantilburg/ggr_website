@@ -62,13 +62,16 @@ function showStage(index) {
   const via = next === location.city ? `${stats.points[0].name} – ` : "";
   const route = rest ? `${words.restDay}: ${location.city}` : `${location.city} – ${via}${next}`;
   [...$("days").children].forEach((button, i) => button.setAttribute("aria-pressed", i === index));
-  // A start town or sight with a "card" in the route data shows its postcard from img/cards/home/
-  const cards = [{ name: location.city, card: location.card }, ...stats.points].filter(place => place.card);
+  // Per day: one sight with a "card" (postcard from img/cards/home/) and a "photo" of the ride (img/stages/)
+  const card = stats.points.find(point => point.card);
   $("stage").innerHTML = `
     <div><p>${date(stats.day, { weekday: "long", day: "numeric", month: "long" })}</p><h3>${route}</h3>
       ${rest ? "" : `<p class="numbers"><b>${stats.distance} km</b>${number(stats.elevation)} m ${words.climbing}</p>`}</div>
     <div><b>${words.onTheWay}</b><ul>${stats.points.map(point => `<li>${point.name}</li>`).join("")}</ul></div>
-    <div class="cards">${cards.map(point => `<img src="/img/cards/home/${point.card}.jpg" alt="${point.name}" width="640" height="454">`).join("")}</div>`;
+    <div class="cards">
+      <img src="/img/cards/home/${card.card}.jpg" alt="${card.name}" width="640" height="454">
+      <figure><img src="/img/stages/${stats.photo}.jpg" alt="" width="720" height="540"><figcaption>${stats.photoCaption}</figcaption></figure>
+    </div>`;
   drawProfile();
 }
 
