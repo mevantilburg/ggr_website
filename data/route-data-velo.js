@@ -4,24 +4,34 @@ const ROUTE_DATA = {
             "id": 1,
             "location": {
                 "city": "Innsbruck",
-                "country": "at"
+                "country": "at",
+                "card": "innsbruck"
             },
             "stats": {
                 "date": "Aug 27",
-                "distance": 131,
-                "elevation": 2000,
+                "distance": 138,
+                "elevation": 1567,
                 "points": [
                     {
                         "name": "Norbertshöhe",
                         "type": "pass"
+                    },
+                    {
+                        "name": "Reschenpass",
+                        "type": "pass"
+                    },
+                    {
+                        "name": "Campanile di Curon",
+                        "type": "place",
+                        "card": "curon"
                     }
                 ],
                 "day": "2027-08-27"
             },
             "postcard": {
                 "id": "postcard1",
-                "image": "img/cards/0.5x/fernpass@0.5x-50.jpg",
-                "large_image": "img/cards/3x/fernpass@3x-50.jpg",
+                "image": "img/cards/0.5x/curon@0.5x-50.jpg",
+                "large_image": "img/cards/3x/curon@3x-50.jpg",
                 "support_image": "img/Curon.jpg",
                 "support_image_source": "",
                 "name": "Campanile di Curon",
@@ -54,29 +64,23 @@ const ROUTE_DATA = {
         {
             "id": 2,
             "location": {
-                "city": "Nauders",
-                "country": "at"
+                "city": "Reschen",
+                "country": "it"
             },
             "stats": {
                 "date": "Aug 28",
-                "distance": 118,
+                "distance": 109,
                 "elevation": 3400,
                 "points": [
                     {
-                        "name": "Reschenpass",
-                        "type": "pass"
-                    },
-                    {
-                        "name": "Lago di Rèsia",
-                        "type": "place"
-                    },
-                    {
                         "name": "Madatsch Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "madatsch"
                     },
                     {
                         "name": "Passo di Stelvio",
-                        "type": "pass"
+                        "type": "pass",
+                        "card": "stelvio"
                     },
                     {
                         "name": "Passo Foscagno",
@@ -101,7 +105,7 @@ const ROUTE_DATA = {
                 },
                 "points": []
             },
-            "accumulatedDistance": 131
+            "accumulatedDistance": 138
         },
         {
             "id": 3,
@@ -111,8 +115,8 @@ const ROUTE_DATA = {
             },
             "stats": {
                 "date": "Aug 29",
-                "distance": 110,
-                "elevation": 2000,
+                "distance": 115,
+                "elevation": 1979,
                 "points": [
                     {
                         "name": "Passo Forcola di Livigno",
@@ -124,7 +128,8 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Morteratsch Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "morteratsch"
                     },
                     {
                         "name": "Albulapass",
@@ -169,7 +174,7 @@ const ROUTE_DATA = {
                     ]
                 }
             },
-            "accumulatedDistance": 249
+            "accumulatedDistance": 247
         },
         {
             "id": 4,
@@ -179,12 +184,13 @@ const ROUTE_DATA = {
             },
             "stats": {
                 "date": "Aug 30",
-                "distance": 101,
-                "elevation": 2500,
+                "distance": 98,
+                "elevation": 1856,
                 "points": [
                     {
                         "name": "Oberalppass",
-                        "type": "pass"
+                        "type": "pass",
+                        "card": "oberalppass"
                     }
                 ],
                 "day": "2027-08-30"
@@ -205,7 +211,7 @@ const ROUTE_DATA = {
                 },
                 "points": []
             },
-            "accumulatedDistance": 359
+            "accumulatedDistance": 362
         },
         {
             "id": 5,
@@ -215,8 +221,8 @@ const ROUTE_DATA = {
             },
             "stats": {
                 "date": "Aug 31",
-                "distance": 105,
-                "elevation": 2100,
+                "distance": 89,
+                "elevation": 1210,
                 "points": [
                     {
                         "name": "Furkapass",
@@ -224,11 +230,13 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Rhône Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "rhone"
                     },
                     {
                         "name": "Hotel Belvedere",
-                        "type": "place"
+                        "type": "place",
+                        "card": "belvedere"
                     }
                 ],
                 "day": "2027-08-31"
@@ -286,7 +294,8 @@ const ROUTE_DATA = {
                 "points": [
                     {
                         "name": "Aletsch Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "aletsch"
                     }
                 ]
             },
@@ -321,7 +330,7 @@ const ROUTE_DATA = {
                     ]
                 }
             },
-            "accumulatedDistance": 565
+            "accumulatedDistance": 549
         },
         {
             "id": 7,
@@ -332,12 +341,13 @@ const ROUTE_DATA = {
             "stats": {
                 "date": "Sept 2",
                 "day": "2027-09-02",
-                "distance": 72,
-                "elevation": 1100,
+                "distance": 82,
+                "elevation": 1460,
                 "points": [
                     {
                         "name": "Zermatt",
-                        "type": "place"
+                        "type": "place",
+                        "card": "zermatt"
                     },
                     {
                         "name": "Matterhorn",
@@ -376,7 +386,7 @@ const ROUTE_DATA = {
                     ]
                 }
             },
-            "accumulatedDistance": 565
+            "accumulatedDistance": 549
         },
         {
             "id": 8,
@@ -386,8 +396,8 @@ const ROUTE_DATA = {
             },
             "stats": {
                 "date": "Sept 3",
-                "distance": 96,
-                "elevation": 2500,
+                "distance": 102,
+                "elevation": 2796,
                 "points": [
                     {
                         "name": "Lac de Moiry",
@@ -395,7 +405,8 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Moiry Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "moiry"
                     }
                 ],
                 "day": "2027-09-03"
@@ -431,7 +442,7 @@ const ROUTE_DATA = {
                     ]
                 }
             },
-            "accumulatedDistance": 637
+            "accumulatedDistance": 631
         },
         {
             "id": 9,
@@ -441,8 +452,8 @@ const ROUTE_DATA = {
             },
             "stats": {
                 "date": "Sept 4",
-                "distance": 95,
-                "elevation": 1990,
+                "distance": 92,
+                "elevation": 1789,
                 "points": [
                     {
                         "name": "Col de la Forclaz",
@@ -450,7 +461,8 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Trient Glacier",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "trient"
                     },
                     {
                         "name": "Col des Montets",
@@ -458,7 +470,8 @@ const ROUTE_DATA = {
                     },
                     {
                         "name": "Mer de Glace",
-                        "type": "glacier"
+                        "type": "glacier",
+                        "card": "merdeglace"
                     }
                 ],
                 "day": "2027-09-04"
@@ -502,7 +515,7 @@ const ROUTE_DATA = {
                 "city": "Chamonix",
                 "country": "fr"
             },
-            "accumulatedDistance": 828
+            "accumulatedDistance": 825
         }
     ]
 };

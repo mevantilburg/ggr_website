@@ -21,17 +21,13 @@ class Translator {
   }
 
   _detectLanguage() {
-    var stored = localStorage.getItem("language");
-    if (this._options.persist && stored) {
+    let stored = null;
+    try { stored = localStorage.getItem("language"); } catch (_) { /* storage blocked */ }
+    if (this._options.persist && this._options.languages.includes(stored)) {
       return stored;
     }
-    var lang = navigator.languages ? navigator.languages[0] : navigator.language;
-    if (this._options.languages.includes(lang.substr(0, 2))) {
-      const languageSwitcherImg = document.querySelector('#languageSwitcher img.flag-icon');
-      languageSwitcherImg.src = "img/" + lang.substr(0, 2) + ".svg";
-      languageSwitcherImg.alt = lang.substr(0, 2) + " Flag";
-    }
-    return lang.substr(0, 2);
+    const lang = (navigator.languages ? navigator.languages[0] : navigator.language).slice(0, 2);
+    return this._options.languages.includes(lang) ? lang : "en";
   }
 
   _fetch(path) {
@@ -71,7 +67,7 @@ class Translator {
     await this._translate(await this._getResource(lang));
     document.documentElement.lang = lang;
     if (this._options.persist) {
-      localStorage.setItem("language", lang);
+      try { localStorage.setItem("language", lang); } catch (_) { /* storage blocked */ }
     }
   }
 

@@ -1,4 +1,4 @@
-import { translator, refreshPostcardHoverEffects } from './index.js?v0.30';  // or from wherever the instance is exported
+import { translator, refreshPostcardHoverEffects } from './index.js?v2.0';
 
 const assetUrl = (relativePath) => new URL(relativePath, import.meta.url).href;
 
@@ -86,7 +86,7 @@ const GPX_BASE_OPTIONS = {
         endIcon: ICON_URLS.finish
     },
     async: true,
-    polyline_options: { color: 'black', dashArray: '15,5' },
+    polyline_options: { color: '#cb181d', weight: 4, dashArray: '15,5' },
 };
 
 const animationAssets = {
@@ -99,69 +99,11 @@ const animationAssets = {
     staticHidden: false
 };
 
-const questions = document.querySelectorAll('.faq_question');
-
-questions.forEach(question => {
-    question.addEventListener('click', () => {
-        const answer = question.children[1];
-        answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
-    });
-});
 function handleClick(event) {
 
     // Do something when clicking the child div
 
     event.stopPropagation();
-
-}
-function toggleMenu() {
-    const menu = document.getElementById("languageDropdown");
-    const eventsMenu = document.getElementById("eventsDropdown");
-    const nav = document.getElementById("navitems");
-    if (menu) menu.style.display = 'none'
-    if (eventsMenu) eventsMenu.style.display = 'none'
-    if (nav.style.display == 'flex') {
-        nav.style.display = 'none'
-    } else {
-
-        nav.style.display = 'flex'
-    }
-}
-function toggleLanguageDropdown() {
-    const menu = document.getElementById("languageDropdown");
-    const eventsMenu = document.getElementById("eventsDropdown");
-    if (eventsMenu) eventsMenu.style.display = 'none'
-
-    if (menu.style.display == 'flex') {
-        menu.style.display = 'none'
-    } else {
-        menu.style.display = 'flex'
-    }
-}
-
-function toggleEventsDropdown() {
-    const menu = document.getElementById("eventsDropdown");
-    const languageMenu = document.getElementById("languageDropdown");
-    if (!menu) return;
-    if (languageMenu) languageMenu.style.display = 'none';
-
-    if (menu.style.display == 'flex') {
-        menu.style.display = 'none'
-    } else {
-        menu.style.display = 'flex'
-    }
-}
-
-function closeMenu() {
-    if (window.innerWidth < 800) {
-        const nav = document.getElementById("navitems");
-
-        nav.style.display = 'none'
-    }
-    const menu = document.getElementById("languageDropdown");
-    const eventsMenu = document.getElementById("eventsDropdown");
-    if (menu) menu.style.display = 'none';
-    if (eventsMenu) eventsMenu.style.display = 'none';
 
 }
 function showModal() {
@@ -182,21 +124,6 @@ function closeModal() {
 
 }
 // todo: start position, end position and refresh on scroll down, long page without having scrolled, catch up
-
-
-
-const slider = document.querySelector(".slider input");
-const img = document.querySelector(".images .img-2");
-const dragLine = document.querySelector(".slider .drag-line");
-if (slider && img && dragLine) {
-    slider.oninput = ({ target: { value } }) => {
-        dragLine.style.left = value + "%";
-        img.style.width = value + "%";
-    };
-} else {
-    console.warn('[Route] Slider elements missing, skipping before/after control setup');
-}
-
 
 
 
@@ -496,7 +423,7 @@ function setupCyclistAnimation() {
 
     const drawInitialTimeline = (showStaticCyclist = true) => {
         context.beginPath();
-        context.strokeStyle = 'black';
+        context.strokeStyle = '#08306b';
         context.lineWidth = 2;
         context.moveTo(75, 0);
         context.setLineDash([35, 10]);
@@ -508,7 +435,7 @@ function setupCyclistAnimation() {
         context.fill();
         context.lineWidth = 2;
         context.setLineDash([]);
-        context.strokeStyle = 'black';
+        context.strokeStyle = '#08306b';
         context.stroke();
         if (showStaticCyclist) {
             drawStraightImage(context, -50, -50);
@@ -537,7 +464,7 @@ function setupCyclistAnimation() {
             context.beginPath();
             context.moveTo(75, 75);
             context.setLineDash([35, 10]);
-            context.strokeStyle = 'black';
+            context.strokeStyle = '#08306b';
             for (let i = 0; i < Math.floor((startScroll - canvasPos)); i++) {
                 if (i < lastCircleY) {
                     const y = calcSineY(i);
@@ -596,7 +523,7 @@ function setupCyclistAnimation() {
                 context.fill();
                 context.lineWidth = 2;
                 context.setLineDash([]);
-                context.strokeStyle = 'black';
+                context.strokeStyle = '#08306b';
                 context.stroke();
             }
 
@@ -1186,10 +1113,6 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
-window.toggleLanguageDropdown = toggleLanguageDropdown;
-window.toggleEventsDropdown = toggleEventsDropdown;
-window.toggleMenu = toggleMenu;
-window.closeMenu = closeMenu;
 window.handleClick = handleClick;
 window.closeModal = closeModal;
 window.showModal = showModal;

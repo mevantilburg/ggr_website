@@ -70,8 +70,8 @@
     <type>glacier</type>
     <img>cards/map/trient-map.jpg</img>
   </wpt>
-  <wpt lon="10.5028" lat="46.8964">
-    <name>Nauders</name>
+  <wpt lon="10.51081" lat="46.8337">
+    <name>Reschen</name>
     <sym>Dot</sym>
     <type>city</type>
   </wpt>

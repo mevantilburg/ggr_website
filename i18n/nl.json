@@ -76,7 +76,12 @@
     "description": "Dit is de routepagina voor fietsers die willen deelnemen aan de tour.",
     "flyer": "Routeflyer. Klik op de flyer om deze in een nieuw tabblad te openen.",
     "gps": "De GPS",
-    "gpsdescription": "GPS-bestanden voor de Glorious Glacier Ride zijn beschikbaar om te downloaden."
+    "gpsdescription": "GPS-bestanden voor de Glorious Glacier Ride zijn beschikbaar om te downloaden.",
+    "mapLead": "De kaart is uit de jaren 30. Sindsdien hebben de gletsjers in de Alpen meer dan de helft van hun volume verloren.",
+    "stagesTitle": "Etappe voor etappe",
+    "stagesLead": "Scrol mee met de fietser. Klik op een ansichtkaart voor het verhaal van een gletsjer of col.",
+    "title2025": "De route van 2025: München – Monaco",
+    "lead2025": "Op zoek naar een langer avontuur? De eerste editie was 1.600 km lang, in 14 etappes. De flyer en GPS-bestanden hieronder horen bij die route."
   },
   "updates": {
     "h1": "The Glorious Glacier Ride 2025",
@@ -127,7 +132,7 @@
     "date": "Chamonix, 4 september 2027",
     "meta": "60 km | 1.500 hoogtemeters | Col des Montets | Trient-gletsjer",
     "introTitle": "De tocht eindigt hier — wees erbij",
-    "introBody1": "Negen dagen lang fietst een peloton van klimaatrijders door ruim 800 km Alpien terrein — getuige van terugtrekkende gletsjers, aanpassende gemeenschappen en een planeet die om actie vraagt. <strong>Op zaterdag 4 september</strong> eindigt die reis in Chamonix. En jij kunt er bij de finish bij zijn.",
+    "introBody1": "Negen dagen lang fietst een peloton van klimaatrijders door 825 km Alpien terrein — getuige van terugtrekkende gletsjers, aanpassende gemeenschappen en een planeet die om actie vraagt. <strong>Op zaterdag 4 september</strong> eindigt die reis in Chamonix. En jij kunt er bij de finish bij zijn.",
     "section1Title": "Rij mee — doe mee aan de Chamonix Climate Ride",
     "section1Body1": "Dit is jouw moment. Lokale rijders uit de regio Chamonix: kom eropuit, klip in en fiets de laatste kilometers mee naast een peloton dat de Alpen heeft doorkruist met een reden. Samen maak je de finish onvergetelijk — en stuur je een krachtige boodschap dat klimaatactie hier begint, in de schaduw van een krimpende gletsjer.",
     "section1Body2": "Om 12:30 vertrek je vanaf het <strong>Centre des Congrès Le Majestic</strong>. De route brengt je naar de Buvette du Glacier du Trient — oog in oog met wat er nog over is van de Trient-gletsjer — waar je het peloton ontmoet dat helemaal vanuit Innsbruck is komen fietsen. Wat je daar ziet, vergeet je niet. Dan samen terug over de Zwitsers-Franse grens, omhoog via de Col des Montets — met een stop bij het chalet op de Col des Montets om kennis te maken met het berg-ecosysteem — voor de afdaling naar Chamonix, waar je wordt onthaald door het publiek op de Place du Triangle de l'Amitié.",
@@ -199,12 +204,13 @@
     "formSuccess": "Bedankt! We nemen snel contact met je op.",
     "formError": "Er is iets misgegaan. Probeer het opnieuw.",
     "backToChamonix": "← Terug naar de Chamonix-eventpagina",
-    "programme2026Note": "<strong>Let op:</strong> het programma op deze pagina is het programma van 2026. Het programma voor 2027 volgt in de loop van 2027."
+    "programme2026Note": "<strong>Let op:</strong> het programma op deze pagina is het programma van 2026. Het programma voor 2027 volgt in de loop van 2027.",
+    "scheduleSignupButtonLabel": "Meld je aan voor de workshops of gesprekken"
   },
   "faq": {
     "h2": "Veelgestelde Vragen",
     "question1": "Wat is de Glorious Glacier Ride?",
-    "answer1": "De Glorious Glacier Ride is een fietservaring langs de mooiste maar krimpende gletsjers van de Alpen, bedoeld om bewustzijn te creëren over klimaatverandering. De totale rit is ruim 800 km lang en er moeten meer dan 17.000 hoogtemeters worden overwonnen. Deelnemers zamelen geld in voor CO₂-verwijdering: ze nodigen vrienden, familie, etc. uit om via hun individuele inzamelingscampagne CO₂ uit de atmosfeer te verwijderen. De Glorious Glacier Ride wordt georganiseerd door Cycling 4 Climate.",
+    "answer1": "De Glorious Glacier Ride is een fietservaring langs de mooiste maar krimpende gletsjers van de Alpen, bedoeld om bewustzijn te creëren over klimaatverandering. De totale rit is 825 km lang en er moeten 16.057 hoogtemeters worden overwonnen. Deelnemers zamelen geld in voor CO₂-verwijdering: ze nodigen vrienden, familie, etc. uit om via hun individuele inzamelingscampagne CO₂ uit de atmosfeer te verwijderen. De Glorious Glacier Ride wordt georganiseerd door Cycling 4 Climate.",
     "question2": "Hoe kan ik de deelnemers steunen?",
     "answer2": "Je kunt een donatie doen aan een deelnemer van jouw keuze. Je kunt kiezen voor een ansichtkaart die naar je wordt verzonden of een directe donatie doen. Met je bijdrage help je jouw deelnemer om zijn CO₂-verwijderingsdoelstelling te halen!",
     "question3": "Wat is de impact van klimaatverandering op gletsjers?",
@@ -224,7 +230,7 @@
     "question10": "Wanneer vindt de Glorious Glacier Ride plaats?",
     "answer10": "De derde editie van de Glorious Glacier Ride vindt plaats van 27 augustus tot en met 4 september 2027, van Innsbruck naar Chamonix. Je kunt de hele route fietsen of losse etappes meerijden. Daarnaast kun je de route ook op een ander moment individueel of met vrienden fietsen. Geef je <strong><a href='/interest.html'>hier</a></strong> op.",
     "question11": "Hoe lang duurt de Glorious Glacier Ride?",
-    "answer11": "De Glorious Glacier Ride 2027 duurt negen dagen: vertrek vanuit Innsbruck op vrijdag 27 augustus, aankomst in Chamonix op zaterdag 4 september. De route is ruim 800 kilometer lang met meer dan 17.000 hoogtemeters. Het volledige dagprogramma volgt binnenkort. Je hoeft niet alles te rijden: losse etappes kunnen ook, bijvoorbeeld de eerste vanuit Innsbruck.",
+    "answer11": "De Glorious Glacier Ride 2027 duurt negen dagen: vertrek vanuit Innsbruck op vrijdag 27 augustus, aankomst in Chamonix op zaterdag 4 september. De route is 825 kilometer lang met 16.057 hoogtemeters. Het volledige dagprogramma volgt binnenkort. Je hoeft niet alles te rijden: losse etappes kunnen ook, bijvoorbeeld de eerste vanuit Innsbruck.",
     "question12": "Kan ik ook een deel van de Glorious Glacier Ride rijden?",
     "answer12": "Ja, dat kan. Idealiter rijd je langs ten minste de Morteratsch, Rhône, Aletsch en Trient gletsjers, en bezoek je de Mer de Glace nabij Chamonix.",
     "question13": "Wat kost deelname?",
@@ -233,8 +239,8 @@
     "answer14": "De strijd tegen klimaatverandering vraagt om impactvolle projecten die op drastische wijze de CO₂ reduceren én beleid dat gedragsverandering teweegbrengt. Volgens het IPCC is namelijk <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40-70% van de reductieopgave</a> daarvan afhankelijk. Vaker fietsen in plaats van autorijden is zo’n gedragsverandering. Net als het stoppen met fossiele reclame.<br><br> Het is heel eenvoudig: meer advertenties voor fossiele producten betekent meer gebruik van fossiele brandstoffen en meer schade aan het klimaat. Het is daarom essentieel dat gemeenten <a href='https://www.worldwithoutfossilads.org/' target='_blank'>een verbod op fossiele reclame</a> instellen in hun openbare ruimtes, zoals bushaltes, verkeersborden en op gebouwen."
   },
   "colToAction": {
-    "subtitle": "Eleven climbs. Eleven calls to action.",
-    "intro": "Every col on the Glorious Glacier Ride, paired with one thing you can do off the bike. Our riders climb the mountain — we all have to climb the same challenge.",
+    "subtitle": "Elf beklimmingen. Elf oproepen tot actie.",
+    "intro": "Bij elke col van de Glorious Glacier Ride hoort iets wat je naast de fiets kunt doen. Onze fietsers beklimmen de berg, maar voor deze uitdaging staan we allemaal.",
     "img01": "img/col-of-change/col-of-change-01.jpg",
     "alt01": "Norbertshöhe — Defend the Truth",
     "img02": "img/col-of-change/col-of-change-02.jpg",
@@ -256,7 +262,18 @@
     "img10": "img/col-of-change/col-of-change-10.jpg",
     "alt10": "Col de la Forclaz — Invest in a Clean Economy",
     "img11": "img/col-of-change/col-of-change-11.jpg",
-    "alt11": "Col des Montets — Reforest Earth"
+    "alt11": "Col des Montets — Reforest Earth",
+    "action01": "Verdedig de waarheid",
+    "action02": "Zie je verdriet onder ogen, maar houd een toekomstbeeld vast",
+    "action03": "Laat de oude wereld los",
+    "action04": "Zie jezelf als burger, niet alleen als consument",
+    "action05": "Neem verantwoordelijkheid",
+    "action06": "Eet planten, geen dieren",
+    "action07": "Laat fossiele brandstoffen achter je",
+    "action08": "Bemoei je met de politiek",
+    "action09": "Bouw aan gendergelijkheid",
+    "action10": "Investeer in een schone economie",
+    "action11": "Herbebos de aarde"
   },
   "titles": {
     "home": "Glorious Glacier Ride",
@@ -316,7 +333,8 @@
     "open": "Bekijk het album",
     "reports2025": "Lees ook de <a href='/updates.html'>dagverslagen van 2025</a>.",
     "homeH2": "Foto's van eerdere edities",
-    "homeText": "Beleef de Glorious Glacier Ride 2025 en 2026 opnieuw in foto's!"
+    "homeText": "Beleef de Glorious Glacier Ride 2025 en 2026 opnieuw in foto's!",
+    "trailer": "Bekijk de film"
   },
   "downloads": {
     "metaTitle": "Downloads | Glorious Glacier Ride",
@@ -328,5 +346,58 @@
     "partnerFrTitle": "Proposition de partenariat 2027",
     "partnerFrMeta": "Frans · PDF · 11 slides · 7 MB",
     "button": "Download PDF"
+  },
+  "home": {
+    "ride": "Fiets mee",
+    "countries": "door vier landen",
+    "climb": "klimmen",
+    "days": "9 dagen",
+    "daysText": "acht etappes, één rustdag",
+    "riders": "50 fietsers",
+    "ridersText": "uit heel Europa is ons doel",
+    "whyTitle": "Zie wat we verliezen",
+    "whyLead": "De Alpengletsjers verloren in de afgelopen 25 jaar bijna 40% van hun volume.",
+    "compare": "Vergelijk de gletsjer in 1920–1940 en 2022",
+    "routeTitle": "Negen dagen door de Alpen",
+    "routeLead": "Kies een dag en bekijk de cols en gletsjers. Fiets de hele route, of rijd een of meer etappes mee.",
+    "profile": "Hoogteprofiel van Innsbruck naar Chamonix",
+    "restDay": "Rustdag",
+    "climbing": "klimmen",
+    "onTheWay": "Onderweg",
+    "mapButton": "Kaart, etappes en ansichtkaarten",
+    "joinTitle": "Kies hoe je meedoet",
+    "fullTitle": "Fiets alle negen dagen",
+    "fullText": "Rijd met het peloton van Innsbruck naar Chamonix. We kamperen en je bagage wordt vervoerd. We streven naar een prijs onder de €1.000, inclusief maaltijden, overnachtingen, pechhulp en bagagevervoer.",
+    "interestButton": "Meld je interesse",
+    "stageTitle": "Rijd een of meer etappes",
+    "stageText": "Start met ons in Innsbruck, beklim de Stelvio op de auto- en motorvrije Bike Day van 28 augustus, of rijd de laatste etappe naar Chamonix. Je kunt de route ook op eigen gelegenheid fietsen.",
+    "cardTitle": "Fiets je niet mee? Steun een fietser",
+    "cardText": "De fietsers versturen ansichtkaarten van de gletsjers en cols langs de route. Met jouw donatie help je CO₂ uit de lucht te halen.",
+    "cardButton": "Bekijk de kaarten",
+    "donate": "Doneer",
+    "startTitle": "Start in Innsbruck",
+    "startDate": "Vrijdag 27 augustus 2027",
+    "startText": "Vertrek met het peloton. Doe de dag ervoor mee aan de gratis Climate Fresk-workshop.",
+    "finishTitle": "Finish in Chamonix",
+    "finishDate": "Zaterdag 4 september 2027",
+    "finishText": "Fiets de laatste kilometers langs de Trientgletsjer en vier de finish in het centrum.",
+    "eventButton": "Meer over dit event",
+    "colsButton": "Bekijk alle kaarten",
+    "raisedAmount": "Ruim €33.000",
+    "raised": "opgehaald tot nu toe",
+    "photosButton": "Bekijk de foto's",
+    "language": "Taal",
+    "newsletter": "Nieuwsbrief",
+    "press": "Voor de pers",
+    "reports": "Dagverslagen 2025"
+  },
+  "supportPage": {
+    "metaTitle": "Steun ons | Glorious Glacier Ride",
+    "h1": "Steun de tocht",
+    "intro": "Met elke donatie helpen we meer fietsers naar de Alpen om aandacht te vragen voor klimaatverandering, en steunen we lokaal natuurherstel en projecten langs de route die CO₂ vastleggen.",
+    "button": "Doneer nu",
+    "secure": "Veilig betalen via Mollie: iDEAL, creditcard en meer",
+    "scan": "Of scan met de camera van je telefoon",
+    "about": "Cycling 4 Climate is een Nederlandse non-profit maar impactgerichte stichting, opgericht in 2019. De Glorious Glacier Ride voert fietsers over 825 km en 16.057 hoogtemeters van Innsbruck naar Chamonix, langs gletsjers die zich terugtrekken."
   }
 }

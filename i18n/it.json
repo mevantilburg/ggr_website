@@ -76,7 +76,12 @@
     "description": "Questa è la pagina del percorso per i ciclisti che desiderano partecipare al tour.",
     "flyer": "Volantino del percorso. Clicca sul volantino per aprirlo in una nuova scheda.",
     "gps": "Il GPS",
-    "gpsdescription": "I file GPS della Glorious Glacier Ride sono disponibili per il download."
+    "gpsdescription": "I file GPS della Glorious Glacier Ride sono disponibili per il download.",
+    "mapLead": "La mappa risale agli anni Trenta. Da allora i ghiacciai delle Alpi hanno perso più della metà del loro volume.",
+    "stagesTitle": "Tappa per tappa",
+    "stagesLead": "Scorri insieme al ciclista. Clicca su una cartolina per scoprire la storia di un ghiacciaio o di un passo.",
+    "title2025": "Il percorso 2025: Monaco di Baviera – Principato di Monaco",
+    "lead2025": "Cerchi un'avventura più lunga? La prima edizione era di 1.600 km in 14 tappe. Il volantino e i file GPS qui sotto si riferiscono a quel percorso."
   },
   "updates": {
     "h1": "The Glorious Glacier Ride 2025",
@@ -127,7 +132,7 @@
     "date": "Chamonix, 4 settembre 2027",
     "meta": "60 km | 1.500 m di dislivello | Col des Montets | ghiacciaio del Trient",
     "introTitle": "Il viaggio finisce qui — fanne parte",
-    "introBody1": "Per nove giorni, un plotone di ciclisti per il clima percorrerà oltre 800 km di terreno alpino — testimoni di ghiacciai in ritirata, comunità che si adattano e un pianeta che chiede azione. <strong>Sabato 4 settembre</strong>, quel viaggio termina a Chamonix. E tu puoi esserci al traguardo.",
+    "introBody1": "Per nove giorni, un plotone di ciclisti per il clima percorrerà 825 km di terreno alpino — testimoni di ghiacciai in ritirata, comunità che si adattano e un pianeta che chiede azione. <strong>Sabato 4 settembre</strong>, quel viaggio termina a Chamonix. E tu puoi esserci al traguardo.",
     "section1Title": "Pedala con noi — unisciti alla Chamonix Climate Ride",
     "section1Body1": "Questo è il tuo momento. Ciclisti locali della regione di Chamonix: uscite, allacciate i pedali e percorrete gli ultimi chilometri accanto a un plotone che ha attraversato le Alpi per una ragione. Insieme renderete il traguardo indimenticabile — e manderete un messaggio potente: l’azione climatica inizia qui, all’ombra di un ghiacciaio che si restringe.",
     "section1Body2": "Alle 12:30 si parte dal <strong>Centre des Congrès Le Majestic</strong>. Il percorso ti porta alla Buvette du Glacier du Trient — faccia a faccia con ciò che resta del ghiacciaio del Trient — dove incontrerai il gruppo che ha pedalato fin da Innsbruck. Ciò che vedrai lì rimarrà con te. Poi si torna insieme oltre il confine franco-svizzero, su per il Col des Montets — con una sosta allo chalet del Col des Montets per scoprire l'ecosistema montano — prima della discesa verso Chamonix, dove sarete accolti dal pubblico in Place du Triangle de l'Amitié.",
@@ -199,12 +204,13 @@
     "formSuccess": "Grazie! Ti contatteremo presto.",
     "formError": "Qualcosa è andato storto. Riprova.",
     "backToChamonix": "← Torna alla pagina dell'evento di Chamonix",
-    "programme2026Note": "<strong>Nota:</strong> il programma su questa pagina è quello del 2026. Il programma per il 2027 seguirà nel corso del 2027."
+    "programme2026Note": "<strong>Nota:</strong> il programma su questa pagina è quello del 2026. Il programma per il 2027 seguirà nel corso del 2027.",
+    "scheduleSignupButtonLabel": "Iscriviti ai workshop o agli incontri"
   },
   "faq": {
     "h2": "Domande Frequenti",
     "question1": "Che cos’è la Glorious Glacier Ride?",
-    "answer1": "La Glorious Glacier Ride è un’esperienza in bicicletta lungo i ghiacciai più belli, ma in via di scioglimento, delle Alpi, con l’obiettivo di sensibilizzare sul cambiamento climatico. Il percorso totale supera gli 800 km e ci sono oltre 17.000 metri di dislivello da superare. I partecipanti raccolgono fondi per la rimozione di CO₂: invitano amici, familiari, ecc. a rimuovere CO₂ dall’atmosfera attraverso la loro campagna di raccolta fondi individuale.",
+    "answer1": "La Glorious Glacier Ride è un’esperienza in bicicletta lungo i ghiacciai più belli, ma in via di scioglimento, delle Alpi, con l’obiettivo di sensibilizzare sul cambiamento climatico. Il percorso totale è di 825 km e ci sono 16.057 metri di dislivello da superare. I partecipanti raccolgono fondi per la rimozione di CO₂: invitano amici, familiari, ecc. a rimuovere CO₂ dall’atmosfera attraverso la loro campagna di raccolta fondi individuale.",
     "question2": "Come posso sostenere i partecipanti?",
     "answer2": "Puoi fare una donazione a un partecipante a tua scelta. Puoi optare per una cartolina che ti verrà inviata o fare una donazione diretta. Con il tuo contributo aiuterai il partecipante a raggiungere il suo obiettivo di rimozione di CO₂!",
     "question3": "Qual è l’impatto del cambiamento climatico sui ghiacciai?",
@@ -224,7 +230,7 @@
     "question10": "Quando si svolge la Glorious Glacier Ride?",
     "answer10": "La terza edizione della Glorious Glacier Ride si svolgerà dal 27 agosto al 4 settembre 2027, da Innsbruck a Chamonix. Puoi percorrere l'intero itinerario o solo alcune tappe, e puoi anche pedalare il percorso da solo o con gli amici in un altro momento. Per iscriversi, compila il modulo <strong><a href='/interest.html'>qui</a></strong>.",
     "question11": "Quanto dura la Glorious Glacier Ride?",
-    "answer11": "La Glorious Glacier Ride 2027 dura nove giorni: partenza da Innsbruck venerdì 27 agosto, arrivo a Chamonix sabato 4 settembre. Il percorso supera gli 800 chilometri con oltre 17.000 metri di dislivello. Il programma dettagliato giorno per giorno seguirà a breve. Non è necessario percorrerlo tutto: si possono affrontare anche solo alcune tappe, ad esempio la prima da Innsbruck.",
+    "answer11": "La Glorious Glacier Ride 2027 dura nove giorni: partenza da Innsbruck venerdì 27 agosto, arrivo a Chamonix sabato 4 settembre. Il percorso è di 825 chilometri con 16.057 metri di dislivello. Il programma dettagliato giorno per giorno seguirà a breve. Non è necessario percorrerlo tutto: si possono affrontare anche solo alcune tappe, ad esempio la prima da Innsbruck.",
     "question12": "Posso anche percorrere solo una parte della Glorious Glacier Ride?",
     "answer12": "Sì, è possibile. Idealmente, dovresti passare almeno per i ghiacciai Morteratsch, Rhône e Aletsch, e visitare la Mer de Glace vicino a Chamonix.",
     "question13": "Quanto costa partecipare?",
@@ -233,8 +239,8 @@
     "answer14": "La lotta contro il cambiamento climatico richiede progetti di grande impatto che riducano drasticamente la CO₂ e politiche che provochino un cambiamento nei comportamenti. Secondo l’IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>il 40–70% dello sforzo di riduzione</a> dipende da questo. Andare più spesso in bicicletta invece di usare l’auto è un tale cambiamento comportamentale. Così come fermare la pubblicità fossile.<br><br> È molto semplice: più pubblicità per i prodotti fossili significa maggiore utilizzo di combustibili fossili e più danni al clima. È quindi essenziale che i comuni introducano <a href='https://www.worldwithoutfossilads.org/' target='_blank'>un divieto di pubblicità fossile</a> nei loro spazi pubblici, come fermate degli autobus, segnali stradali e edifici."
   },
   "colToAction": {
-    "subtitle": "Eleven climbs. Eleven calls to action.",
-    "intro": "Every col on the Glorious Glacier Ride, paired with one thing you can do off the bike. Our riders climb the mountain — we all have to climb the same challenge.",
+    "subtitle": "Undici salite. Undici inviti all'azione.",
+    "intro": "Ogni passo della Glorious Glacier Ride è abbinato a qualcosa che puoi fare anche senza bici. I nostri ciclisti scalano la montagna, ma la stessa sfida ci riguarda tutti.",
     "img01": "img/col-of-change/col-of-change-01.jpg",
     "alt01": "Norbertshöhe — Defend the Truth",
     "img02": "img/col-of-change/col-of-change-02.jpg",
@@ -256,7 +262,18 @@
     "img10": "img/col-of-change/col-of-change-10.jpg",
     "alt10": "Col de la Forclaz — Invest in a Clean Economy",
     "img11": "img/col-of-change/col-of-change-11.jpg",
-    "alt11": "Col des Montets — Reforest Earth"
+    "alt11": "Col des Montets — Reforest Earth",
+    "action01": "Difendi la verità",
+    "action02": "Affronta il dolore, ma conserva una visione del futuro",
+    "action03": "Lascia andare il vecchio mondo",
+    "action04": "Sentiti cittadino, non solo consumatore",
+    "action05": "Assumiti la responsabilità",
+    "action06": "Mangia piante, non animali",
+    "action07": "Supera i combustibili fossili",
+    "action08": "Impegnati in politica",
+    "action09": "Costruisci la parità di genere",
+    "action10": "Investi in un'economia pulita",
+    "action11": "Riforesta la Terra"
   },
   "titles": {
     "home": "Glorious Glacier Ride",
@@ -316,7 +333,8 @@
     "open": "Apri l'album",
     "reports2025": "Leggi anche i <a href='/updates.html'>resoconti giornalieri del 2025</a>.",
     "homeH2": "Foto delle edizioni precedenti",
-    "homeText": "Rivivi la Glorious Glacier Ride 2025 e 2026 in foto!"
+    "homeText": "Rivivi la Glorious Glacier Ride 2025 e 2026 in foto!",
+    "trailer": "Guarda il video"
   },
   "downloads": {
     "metaTitle": "Download | Glorious Glacier Ride",
@@ -328,5 +346,58 @@
     "partnerFrTitle": "Proposition de partenariat 2027",
     "partnerFrMeta": "Francese · PDF · 11 slide · 7 MB",
     "button": "Scarica il PDF"
+  },
+  "home": {
+    "ride": "Partecipa",
+    "countries": "attraverso quattro Paesi",
+    "climb": "di dislivello",
+    "days": "9 giorni",
+    "daysText": "otto tappe, un giorno di riposo",
+    "riders": "50 ciclisti",
+    "ridersText": "da tutta Europa: è il nostro obiettivo",
+    "whyTitle": "Guarda che cosa stiamo perdendo",
+    "whyLead": "I ghiacciai alpini hanno perso quasi il 40% del loro volume negli ultimi 25 anni.",
+    "compare": "Confronta il ghiacciaio nel 1920–1940 e nel 2022",
+    "routeTitle": "Nove giorni attraverso le Alpi",
+    "routeLead": "Scegli un giorno per scoprire i passi e i ghiacciai. Percorri l'intero itinerario o unisciti a noi per una o più tappe.",
+    "profile": "Profilo altimetrico da Innsbruck a Chamonix",
+    "restDay": "Riposo",
+    "climbing": "di dislivello",
+    "onTheWay": "Lungo il percorso",
+    "mapButton": "Mappa, tappe e cartoline",
+    "joinTitle": "Scegli come partecipare",
+    "fullTitle": "Pedala per tutti i nove giorni",
+    "fullText": "Unisciti al plotone da Innsbruck a Chamonix. Dormiamo in campeggio e il tuo bagaglio viene trasportato. Vogliamo restare sotto i 1.000 €, con pasti, alloggio, assistenza stradale e trasporto bagagli inclusi.",
+    "interestButton": "Segnala il tuo interesse",
+    "stageTitle": "Pedala per una o più tappe",
+    "stageText": "Parti con noi da Innsbruck, scala lo Stelvio nel Bike Day senza auto né moto del 28 agosto, o percorri l'ultima tappa fino a Chamonix. Puoi anche percorrere l'itinerario per conto tuo.",
+    "cardTitle": "Non pedali? Sostieni un ciclista",
+    "cardText": "I ciclisti spediscono cartoline dai ghiacciai e dai passi lungo il percorso. La tua donazione aiuta a rimuovere CO₂ dall'atmosfera.",
+    "cardButton": "Guarda le cartoline",
+    "donate": "Dona",
+    "startTitle": "Partenza da Innsbruck",
+    "startDate": "Venerdì 27 agosto 2027",
+    "startText": "Parti con il plotone. Il giorno prima, partecipa al workshop gratuito Climate Fresk.",
+    "finishTitle": "Arrivo a Chamonix",
+    "finishDate": "Sabato 4 settembre 2027",
+    "finishText": "Percorri gli ultimi chilometri accanto al ghiacciaio del Trient e festeggia in centro.",
+    "eventButton": "Scopri l'evento",
+    "colsButton": "Guarda tutte le schede",
+    "raisedAmount": "Oltre 33.000 €",
+    "raised": "raccolti finora",
+    "photosButton": "Guarda le foto",
+    "language": "Lingua",
+    "newsletter": "Newsletter",
+    "press": "Per la stampa",
+    "reports": "Resoconti 2025"
+  },
+  "supportPage": {
+    "metaTitle": "Sostienici | Glorious Glacier Ride",
+    "h1": "Sostieni il viaggio",
+    "intro": "Ogni donazione ci aiuta a portare più ciclisti sulle Alpi per sensibilizzare sul cambiamento climatico e a finanziare progetti locali di ripristino della natura e di stoccaggio della CO₂ lungo il percorso.",
+    "button": "Dona ora",
+    "secure": "Pagamento sicuro tramite Mollie: iDEAL, carta e altro",
+    "scan": "Oppure inquadra con la fotocamera del telefono",
+    "about": "Cycling 4 Climate è una fondazione olandese senza scopo di lucro ma con impatto, nata nel 2019. La Glorious Glacier Ride porta i ciclisti da Innsbruck a Chamonix: 825 km e 16.057 metri di dislivello, lungo diversi ghiacciai in ritiro."
   }
 }

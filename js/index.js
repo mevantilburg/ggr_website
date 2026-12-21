@@ -1,83 +1,54 @@
+// Shared by every page: translations, menu and language choice.
+import Translator from "./translator.js?v2.0";
 
-import Translator from "./translator.js?v0.30";
+const LANGUAGES = ["de", "en", "fr", "it", "nl"];
 
 export const translator = new Translator({
-  persist: false,
-  languages: ["de", "en", "fr", "it", "nl"],
+  persist: true, // remember the chosen language on the next page
+  languages: LANGUAGES,
   defaultLanguage: "en",
   detectLanguage: true,
   filesLocation: "/i18n"
 });
 
+const langSelect = document.getElementById("langSelect");
+// The thank-you page opens in the language used on the form (?lang=nl)
+const requested = new URLSearchParams(location.search).get("lang");
+const startLanguage = LANGUAGES.includes(requested) ? requested : translator.getCurrentLanguage();
+translator.load(startLanguage);
 
-translator.load();
-document.addEventListener("DOMContentLoaded", function () {
-  // Select all dropdown items
-  const languageItems = document.querySelectorAll('#languageDropdown .dropdown-item');
-  // Select the flag image inside the language switcher button
-  const languageSwitcherImg = document.querySelector('#languageSwitcher img.flag-icon');
-  
-  languageItems.forEach(item => {
-    item.addEventListener('click', function (event) {
-      event.preventDefault(); // Prevent default anchor behavior
+if (langSelect) {
+  langSelect.value = startLanguage;
+  langSelect.addEventListener("change", () => translator.load(langSelect.value));
+}
 
-      // Determine the language from the element's ID (e.g., "nlLink" -> "nl")
-      const lang = this.id.replace('Link', '');
-      
-      // Update the switcher button flag using the clicked item's flag image
-      const selectedFlagImg = this.querySelector('img.flag-icon');
-      if (selectedFlagImg) {
-        languageSwitcherImg.src = selectedFlagImg.src;
-        languageSwitcherImg.alt = selectedFlagImg.alt;
-      }
-      
-      // Call your function to switch language, passing the language code
-      translator.load(lang);
-      
-      // Hide the dropdown menu after selection
-      const nav = document.getElementById("languageDropdown");
-      nav.style.display = 'none';
-    });
-  });
-
-  // Setup postcard effects with a slight delay to ensure DOM is fully rendered
-  setTimeout(() => {
-    setupPostcardHoverEffects();
-    
-  }, 500);
+// Menu on small screens
+const menuButton = document.getElementById("menuButton");
+const navLinks = document.getElementById("navLinks");
+const eventsMenu = document.querySelector(".nav_events");
+function setMenu(open) {
+  navLinks.classList.toggle("open", open);
+  menuButton.setAttribute("aria-expanded", open);
+}
+if (menuButton && navLinks) {
+  menuButton.addEventListener("click", () => setMenu(!navLinks.classList.contains("open")));
+  navLinks.addEventListener("click", event => { if (event.target.closest("a")) setMenu(false); });
+}
+document.addEventListener("click", event => {
+  if (eventsMenu && !eventsMenu.contains(event.target)) eventsMenu.open = false;
+});
+document.addEventListener("keydown", event => {
+  if (event.key !== "Escape") return;
+  if (eventsMenu) eventsMenu.open = false;
+  if (menuButton && navLinks) setMenu(false);
 });
 
-// Function to set up hover effects for postcards
-function setupPostcardHoverEffects() {
-  console.log("Setting up postcard hover effects");
-  // Get all day stats elements with postcards
-  const dayStats = document.querySelectorAll('[data-postcard-day]');
-  
-  dayStats.forEach(stat => {
-    const dayId = stat.getAttribute('data-postcard-day');
-    const postcardImage = document.getElementById(`pc${dayId}`);
-    
-    if (postcardImage) {
-      // Add mouseenter event
-      stat.addEventListener('mouseenter', () => {
-        postcardImage.classList.add('hover_animate');
-      });
-      
-      // Add mouseleave event
-      stat.addEventListener('mouseleave', () => {
-        postcardImage.classList.remove('hover_animate');
-      });
-    }
-  });
-}
-
-// If you need to trigger the setup after AJAX calls or dynamic content loading
+// Lift a postcard out of its envelope while hovering over its stage (route page)
 export function refreshPostcardHoverEffects() {
-  setupPostcardHoverEffects();
-}
-
-// You might need this function if the route is rendered via AJAX
-// and the elements aren't available when DOMContentLoaded fires
-export function triggerRouteRenderedEvent() {
-  document.dispatchEvent(new CustomEvent('route-rendered'));
+  document.querySelectorAll("[data-postcard-day]").forEach(stat => {
+    const card = document.getElementById(`pc${stat.getAttribute("data-postcard-day")}`);
+    if (!card) return;
+    stat.addEventListener("mouseenter", () => card.classList.add("hover_animate"));
+    stat.addEventListener("mouseleave", () => card.classList.remove("hover_animate"));
+  });
 }
