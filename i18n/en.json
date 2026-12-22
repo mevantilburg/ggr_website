@@ -275,7 +275,11 @@
     "action08": "Engage in politics",
     "action09": "Build gender equality",
     "action10": "Invest in a clean economy",
-    "action11": "Reforest Earth"
+    "action11": "Reforest Earth",
+    "prev": "Previous cols",
+    "next": "Next cols",
+    "profile": "Elevation profile from Innsbruck to Chamonix with the eleven cols",
+    "close": "Close"
   },
   "titles": {
     "home": "Glorious Glacier Ride",

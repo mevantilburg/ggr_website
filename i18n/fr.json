@@ -275,7 +275,11 @@
     "action08": "Engagez-vous en politique",
     "action09": "Construisez l'égalité femmes-hommes",
     "action10": "Investissez dans une économie propre",
-    "action11": "Reboisez la Terre"
+    "action11": "Reboisez la Terre",
+    "prev": "Cols précédents",
+    "next": "Cols suivants",
+    "profile": "Profil d'altitude d'Innsbruck à Chamonix avec les onze cols",
+    "close": "Fermer"
   },
   "titles": {
     "home": "Glorious Glacier Ride",

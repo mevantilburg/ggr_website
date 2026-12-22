@@ -275,7 +275,11 @@
     "action08": "Impegnati in politica",
     "action09": "Costruisci la parità di genere",
     "action10": "Investi in un'economia pulita",
-    "action11": "Riforesta la Terra"
+    "action11": "Riforesta la Terra",
+    "prev": "Passi precedenti",
+    "next": "Passi successivi",
+    "profile": "Profilo altimetrico da Innsbruck a Chamonix con gli undici passi",
+    "close": "Chiudi"
   },
   "titles": {
     "home": "Glorious Glacier Ride",

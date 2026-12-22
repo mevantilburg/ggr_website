@@ -275,7 +275,11 @@
     "action08": "Misch dich in die Politik ein",
     "action09": "Schaff Gleichberechtigung",
     "action10": "Investiere in eine saubere Wirtschaft",
-    "action11": "Bewalde die Erde neu"
+    "action11": "Bewalde die Erde neu",
+    "prev": "Vorherige Pässe",
+    "next": "Nächste Pässe",
+    "profile": "Höhenprofil von Innsbruck nach Chamonix mit den elf Pässen",
+    "close": "Schließen"
   },
   "titles": {
     "home": "Glorious Glacier Ride",

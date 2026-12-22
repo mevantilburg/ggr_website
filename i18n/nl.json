@@ -275,7 +275,11 @@
     "action08": "Bemoei je met de politiek",
     "action09": "Bouw aan gendergelijkheid",
     "action10": "Investeer in een schone economie",
-    "action11": "Herbebos de aarde"
+    "action11": "Herbebos de aarde",
+    "prev": "Vorige cols",
+    "next": "Volgende cols",
+    "profile": "Hoogteprofiel van Innsbruck naar Chamonix met de elf cols",
+    "close": "Sluiten"
   },
   "titles": {
     "home": "Glorious Glacier Ride",
