@@ -16,8 +16,8 @@ var SENDER_NAME = 'Glorious Glacier Ride';
 // LaPosta newsletter. The API key is NOT in this code: add it under
 // Project settings → Script properties as LAPOSTA_API_KEY.
 var LAPOSTA_LIST_ID = 'w1s01gmbom';
-var LAPOSTA_FIRSTNAME_FIELD = 'voornaam';   // check with checkLaposta()
-var LAPOSTA_LASTNAME_FIELD = 'achternaam';  // leave '' if the list has no such field
+var LAPOSTA_FIRSTNAME_FIELD = 'firstname';  // checked with checkLaposta()
+var LAPOSTA_LASTNAME_FIELD = 'lastname';
 
 var FIELDS = [
   ['timestamp', 'Timestamp'],

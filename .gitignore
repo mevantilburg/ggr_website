@@ -2,3 +2,4 @@
 .playwright/
 .playwright-mcp/
 .claude/settings.local.json
+.~lock.*
