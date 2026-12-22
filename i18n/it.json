@@ -290,7 +290,7 @@
     "metaTitle": "Modulo di interesse | Glorious Glacier Ride",
     "h1": "Pedala con noi nel 2027",
     "date": "Innsbruck – Chamonix<br>27 agosto – 4 settembre 2027",
-    "intro": "Sei pronto per la tua avventura del 2027? Venerdì 27 agosto vogliamo partire da Innsbruck per la Glorious Glacier Ride con un plotone di 50 ciclisti da tutta Europa. Giovedì pomeriggio (26 agosto) diamo il benvenuto a tutti a Innsbruck. Non è obbligatorio: puoi unirti a noi anche venerdì mattina. Per stare il più vicino possibile alla natura e goderci le Alpi, dormiremo in campeggio. Tenda, materassino, sacco a pelo e il resto del bagaglio verranno trasportati (ma naturalmente puoi anche portarli sulla tua bici). Il nostro obiettivo è mantenere il costo del viaggio sotto i 1.000 €. Il prezzo comprende pasti, alloggio, assistenza stradale e trasporto bagagli. Il viaggio fino a Innsbruck e il ritorno a casa sono da organizzare per conto tuo.",
+    "intro": "Sei pronto per la tua avventura del 2027? Venerdì 27 agosto vogliamo partire da Innsbruck per la Glorious Glacier Ride con un plotone di 50 ciclisti da tutta Europa.<br><br>Giovedì pomeriggio (26 agosto) diamo il benvenuto a tutti a Innsbruck. Non è obbligatorio: puoi unirti a noi anche venerdì mattina.<br><br>Per stare il più vicino possibile alla natura e goderci le Alpi, dormiremo in campeggio. Tenda, materassino, sacco a pelo e il resto del bagaglio verranno trasportati (ma naturalmente puoi anche portarli sulla tua bici).<br><br>Il nostro obiettivo è mantenere il costo del viaggio sotto i 1.000 €. Il prezzo comprende pasti, alloggio, assistenza stradale e trasporto bagagli. Il viaggio fino a Innsbruck e il ritorno a casa sono da organizzare per conto tuo.",
     "requiredNote": "I campi contrassegnati con * sono obbligatori.",
     "firstName": "Nome *",
     "lastName": "Cognome *",
@@ -321,7 +321,8 @@
     "teamFunds": "<strong>Raccolta fondi:</strong> ogni partecipante del plotone raccoglie almeno 1.000 €. È più o meno l'impronta di CO₂ annuale di un europeo medio (circa 7 tonnellate, a 150 € la tonnellata), che rimuoviamo insieme dall'atmosfera.",
     "teamMeals": "<strong>Mangiare insieme:</strong> un cuoco compra gli ingredienti e prepara pasti nutrienti. A cucinare e lavare i piatti diamo una mano tutti.",
     "teamOwn": "Pedali una o più tappe, o il percorso per conto tuo? Allora avvii anche tu una raccolta fondi personale, senza importo minimo.",
-    "teamCheck": "Partecipo come membro della squadra: raccolgo almeno 1.000 € e aiuto a cucinare e lavare i piatti. *"
+    "teamCheck": "Partecipo come membro della squadra: raccolgo almeno 1.000 € e aiuto a cucinare e lavare i piatti. *",
+    "newsletter": "Tenetemi aggiornato: iscrivetemi alla newsletter."
   },
   "thankYou": {
     "metaTitle": "Grazie | Glorious Glacier Ride",
@@ -403,7 +404,8 @@
     "fameText": "Questi ciclisti hanno pedalato la Glorious Glacier Ride nel 2025 e nel 2026 e hanno raccolto fondi per l'azione per il clima. Grazie!",
     "fameHome": "Conosci i ciclisti del 2025 e del 2026: hanno pedalato lungo i ghiacciai e raccolto fondi per l'azione per il clima.",
     "fameButton": "Scopri le storie dei partecipanti delle edizioni precedenti",
-    "fameMeta": "Albo d'oro | Glorious Glacier Ride"
+    "fameMeta": "Albo d'oro | Glorious Glacier Ride",
+    "routeDraft": "Nota: il percorso 2027 è ancora una bozza. Tappe, distanze e dislivello possono ancora cambiare."
   },
   "supportPage": {
     "metaTitle": "Sostienici | Glorious Glacier Ride",

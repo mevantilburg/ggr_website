@@ -816,3 +816,5 @@ details.q:last-of-type{border-bottom:1px solid #08306b40}
 .team_box li+li{margin-top:8px}
 .form_checkbox_label.team_check{align-items:flex-start;font-weight:600}
 .form_checkbox_label.team_check input{margin-top:2px}
+.route_draft{margin-top:14px;font-size:14px;font-style:italic;color:#08306bb3}
+.form_group[hidden]{display:none}

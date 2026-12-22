@@ -13,6 +13,12 @@ var NOTIFY_TO = 'joost@cycling4climate.nl';
 var SHEET_NAME = 'Interest 2027';
 var SENDER_NAME = 'Glorious Glacier Ride';
 
+// LaPosta newsletter. The API key is NOT in this code: add it under
+// Project settings → Script properties as LAPOSTA_API_KEY.
+var LAPOSTA_LIST_ID = 'w1s01gmbom';
+var LAPOSTA_FIRSTNAME_FIELD = 'voornaam';   // check with checkLaposta()
+var LAPOSTA_LASTNAME_FIELD = 'achternaam';  // leave '' if the list has no such field
+
 var FIELDS = [
   ['timestamp', 'Timestamp'],
   ['language', 'Language'],
@@ -26,7 +32,8 @@ var FIELDS = [
   ['participation', 'Participation'],
   ['motivation', 'Motivation'],
   ['source', 'How found'],
-  ['teamCommitment', 'Team commitment (peloton)']
+  ['teamCommitment', 'Team commitment (peloton)'],
+  ['newsletter', 'Newsletter']
 ];
 
 var CONFIRMATION = {
@@ -70,6 +77,9 @@ function doPost(e) {
   record.language = lang;
   record.email = email;
   record.participation = { peloton: 'Met het peloton', self: 'Zelf fietsen' }[record.participation] || record.participation;
+  var wantsNews = record.newsletter === 'yes';
+  record.newsletter = wantsNews ? 'Ja' : '';
+  if (wantsNews) record.newsletter = subscribeLaposta_(email, record.firstName, record.lastName);
   record.teamCommitment = record.teamCommitment === 'yes' ? 'Ja: min. €1.000 inzamelen, helpen met koken en afwas' : '';
 
   var lock = LockService.getScriptLock();
@@ -142,4 +152,52 @@ function testSubmission() {
     firstName: 'Test', lastName: 'Rider', email: NOTIFY_TO, phone: '', city: 'Utrecht', country: 'Nederland',
     birthYear: '1980', participation: 'peloton', motivation: 'Test', source: 'other (Anders)', teamCommitment: 'yes', language: 'nl'
   } });
+}
+
+// Adds the participant to the LaPosta list. Never blocks the registration:
+// returns a short status for the sheet and the notification email.
+function subscribeLaposta_(email, firstName, lastName) {
+  var key = PropertiesService.getScriptProperties().getProperty('LAPOSTA_API_KEY');
+  if (!key) return 'Ja (niet doorgestuurd: geen LAPOSTA_API_KEY)';
+  var payload = {
+    list_id: LAPOSTA_LIST_ID,
+    ip: '127.0.0.1',
+    email: email,
+    source_url: 'https://gloriousglacier.eu/interest.html',
+    'options[upsert]': 'true'
+  };
+  if (LAPOSTA_FIRSTNAME_FIELD) payload['custom_fields[' + LAPOSTA_FIRSTNAME_FIELD + ']'] = firstName;
+  if (LAPOSTA_LASTNAME_FIELD) payload['custom_fields[' + LAPOSTA_LASTNAME_FIELD + ']'] = lastName;
+  try {
+    var res = UrlFetchApp.fetch('https://api.laposta.org/v2/member', {
+      method: 'post',
+      payload: payload,
+      headers: { Authorization: 'Basic ' + Utilities.base64Encode(key + ':') },
+      muteHttpExceptions: true
+    });
+    var code = res.getResponseCode();
+    if (code === 200 || code === 201) return 'Ja (aangemeld bij LaPosta)';
+    var err = {};
+    try { err = JSON.parse(res.getContentText()).error || {}; } catch (_) { }
+    return 'Ja (LaPosta-fout ' + code + ': ' + (err.message || '') + ')';
+  } catch (e) {
+    return 'Ja (LaPosta niet bereikbaar)';
+  }
+}
+
+// Run once from the editor: logs the list name and its field names,
+// so you can check LAPOSTA_LIST_ID and the two field constants above.
+function checkLaposta() {
+  var key = PropertiesService.getScriptProperties().getProperty('LAPOSTA_API_KEY');
+  if (!key) throw new Error('Add LAPOSTA_API_KEY under Project settings → Script properties first.');
+  var opts = { headers: { Authorization: 'Basic ' + Utilities.base64Encode(key + ':') }, muteHttpExceptions: true };
+  var list = UrlFetchApp.fetch('https://api.laposta.org/v2/list/' + LAPOSTA_LIST_ID, opts);
+  Logger.log('List: ' + list.getContentText());
+  var fields = UrlFetchApp.fetch('https://api.laposta.org/v2/field?list_id=' + LAPOSTA_LIST_ID, opts);
+  try {
+    JSON.parse(fields.getContentText()).data.forEach(function (f) {
+      var x = f.field;
+      Logger.log(x.name + ' → custom_fields[' + x.custom_name + ']' + (x.required ? ' (required)' : ''));
+    });
+  } catch (_) { Logger.log(fields.getContentText()); }
 }

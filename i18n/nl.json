@@ -290,7 +290,7 @@
     "metaTitle": "Interesseformulier | Glorious Glacier Ride",
     "h1": "Fiets mee in 2027",
     "date": "Innsbruck – Chamonix<br>27 augustus – 4 september 2027",
-    "intro": "Ben jij klaar voor jouw avontuur van 2027? Op vrijdag 27 augustus willen we de Glorious Glacier Ride starten vanuit Innsbruck, met een peloton van 50 fietsers uit heel Europa. Op donderdagmiddag (26 augustus) heten we iedereen welkom in Innsbruck. Dat is niet verplicht: je kunt ook op vrijdagochtend aansluiten. Om zo dicht mogelijk bij de natuur te zijn en volop van de Alpen te genieten, overnachten we op campings. Je tent, slaapmatje, slaapzak en overige bagage worden vervoerd (maar je mag ze natuurlijk ook zelf op je fiets meenemen). We streven ernaar de kosten van de reis onder de €1.000 te houden. Dat is inclusief maaltijden, overnachtingen, pechhulp onderweg en bagagevervoer. Je reis naar Innsbruck en weer naar huis regel je zelf.",
+    "intro": "Ben jij klaar voor jouw avontuur van 2027? Op vrijdag 27 augustus willen we de Glorious Glacier Ride starten vanuit Innsbruck, met een peloton van 50 fietsers uit heel Europa.<br><br>Op donderdagmiddag (26 augustus) heten we iedereen welkom in Innsbruck. Dat is niet verplicht: je kunt ook op vrijdagochtend aansluiten.<br><br>Om zo dicht mogelijk bij de natuur te zijn en volop van de Alpen te genieten, overnachten we op campings. Je tent, slaapmatje, slaapzak en overige bagage worden vervoerd (maar je mag ze natuurlijk ook zelf op je fiets meenemen).<br><br>We streven ernaar de kosten van de reis onder de €1.000 te houden. Dat is inclusief maaltijden, overnachtingen, pechhulp onderweg en bagagevervoer. Je reis naar Innsbruck en weer naar huis regel je zelf.",
     "requiredNote": "Velden met een * zijn verplicht.",
     "firstName": "Voornaam *",
     "lastName": "Achternaam *",
@@ -321,7 +321,8 @@
     "teamFunds": "<strong>Inzamelen:</strong> elke deelnemer van het peloton zamelt minimaal €1.000 in. Dat is ongeveer de jaarlijkse CO₂-uitstoot van een gemiddelde Europeaan (zo'n 7 ton, à €150 per ton), die we samen uit de lucht halen.",
     "teamMeals": "<strong>Samen eten:</strong> een kok koopt de ingrediënten in en zorgt voor voedzame maaltijden. Meehelpen met koken en afwassen doen we samen.",
     "teamOwn": "Rijd je een of meer etappes, of fiets je de route op eigen gelegenheid? Dan start je ook een eigen inzamelactie, zonder minimumbedrag.",
-    "teamCheck": "Ik doe mee als teamlid: ik zamel minimaal €1.000 in en help mee met koken en afwassen. *"
+    "teamCheck": "Ik doe mee als teamlid: ik zamel minimaal €1.000 in en help mee met koken en afwassen. *",
+    "newsletter": "Hou me op de hoogte: schrijf me in voor de nieuwsbrief."
   },
   "thankYou": {
     "metaTitle": "Bedankt | Glorious Glacier Ride",
@@ -403,7 +404,8 @@
     "fameText": "Deze fietsers reden de Glorious Glacier Ride in 2025 en 2026 en haalden geld op voor klimaatactie. Dank jullie wel!",
     "fameHome": "Maak kennis met de fietsers van 2025 en 2026: ze fietsten langs de gletsjers en haalden geld op voor klimaatactie.",
     "fameButton": "Lees de verhalen van eerdere deelnemers",
-    "fameMeta": "Hall of fame | Glorious Glacier Ride"
+    "fameMeta": "Hall of fame | Glorious Glacier Ride",
+    "routeDraft": "Let op: de route voor 2027 is nog in concept. Etappes, afstanden en hoogtemeters kunnen nog veranderen."
   },
   "supportPage": {
     "metaTitle": "Steun ons | Glorious Glacier Ride",
