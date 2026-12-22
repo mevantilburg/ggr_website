@@ -226,7 +226,7 @@
     "question8": "How is my contribution spent?",
     "answer8": "If you donate via a postcard, €5 is used for printing and postage costs. The remaining portion is used to fund a CO₂ removal project by the Carboneers. The Cycling 4 Climate Foundation collects your donation, and at the end, the full amount is used to remove CO₂.",
     "question9": "How can I cycle the Glorious Glacier Ride?",
-    "answer9": "First of all, you obviously need good physical fitness! In addition, you need to be willing to launch a CO₂ removal campaign. Your goal is to remove as many tons of CO₂ (in tons) as your age. So if you are 30 years old, you must remove 30 tons of CO₂, which at a price of €150 per ton amounts to a target of €4,500. In other words: mobilize enough people to collectively remove your age in CO₂. On average, a European emits about ±<a href='https://www.eea.europa.eu/en/analysis/maps-and-charts/greenhouse-gases-viewer-data-viewers' target='_blank'>7.5 tons</a> of CO₂ per year (a Dutch person emits 9 tons per year).<br><br>If you want to cycle the GGR, you can register <strong><a href='/interest.html'>here</a></strong>.",
+    "answer9": "First of all, you obviously need good physical fitness! You also start your own fundraising campaign to remove CO₂ from the air. If you ride with the peloton, you raise at least €1,000: roughly the yearly CO₂ footprint of an average European (about 7 tons, at €150 per ton). If you ride one or more stages or cycle the route on your own, there is no minimum amount, but every euro counts.<br><br>Want to ride the GGR? You can sign up <strong><a href='/interest.html'>here</a></strong>.",
     "question10": "When does the Glorious Glacier Ride take place?",
     "answer10": "The third edition of the Glorious Glacier Ride takes place from 27 August to 4 September 2027, from Innsbruck to Chamonix. You can ride the full route or join for individual stages, and you can also cycle the route on your own or with friends at another time. Register <strong><a href='/interest.html'>here</a></strong>.",
     "question11": "How long does the Glorious Glacier Ride last?",
@@ -234,9 +234,11 @@
     "question12": "Can I also ride part of the Glorious Glacier Ride?",
     "answer12": "Yes, you can. Ideally, you ride past at least the Morteratsch, Rhône, Aletsch and Trient glaciers, and visit the Mer de Glace near Chamonix.",
     "question13": "What is the cost of participation?",
-    "answer13": "<strong>Organised ride with the peloton:</strong> the costs are still being determined and will probably be known in early 2027.<br><br><strong>Riding individually:</strong> the registration fee is €50. You then receive the GPX file, the daily schedule, and a personal fundraising page on the website. You will also receive the postcards to send to your supporters, and you will be included in the list of Glorious Glacier Riders.<br><br><a href='/interest.html'>Let us know</a>.",
+    "answer13": "<strong>Organised ride with the peloton:</strong> we aim to keep the cost under €1,000, including campsites, meals by our cook, roadside assistance and luggage transport. The exact amount will probably be known in early 2027. You bring your own tent.<br><br><strong>Riding individually:</strong> the registration fee is €50. You then receive the GPX file, the daily schedule, and a personal fundraising page on the website. You will also receive the postcards to send to your supporters, and you will be included in the list of Glorious Glacier Riders.<br><br><a href='/interest.html'>Let us know</a>.",
     "question14": "With which simple measure do municipalities have influence?",
-    "answer14": "The fight against climate change requires impactful projects that drastically reduce CO₂ and policies that bring about behavioral change. According to the IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40–70% of the reduction effort</a> depends on this. Cycling more often instead of driving is one such behavioral change. Just like stopping fossil advertising.<br><br> It’s very simple: more advertising for fossil products means more use of fossil fuels and more damage to the climate. It is therefore essential that municipalities introduce <a href='https://www.worldwithoutfossilads.org/' target='_blank'>a ban on fossil advertising</a> in their public spaces, such as bus stops, traffic signs, and buildings."
+    "answer14": "The fight against climate change requires impactful projects that drastically reduce CO₂ and policies that bring about behavioral change. According to the IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>40–70% of the reduction effort</a> depends on this. Cycling more often instead of driving is one such behavioral change. Just like stopping fossil advertising.<br><br> It’s very simple: more advertising for fossil products means more use of fossil fuels and more damage to the climate. It is therefore essential that municipalities introduce <a href='https://www.worldwithoutfossilads.org/' target='_blank'>a ban on fossil advertising</a> in their public spaces, such as bus stops, traffic signs, and buildings.",
+    "question15": "What is expected of me in the peloton?",
+    "answer15": "The Glorious Glacier Ride is a group journey: we make it a success together. We stay at campsites and sleep in our own tents; your tent and luggage are transported. A cook buys the ingredients and makes sure we get nourishing meals, and we all help with cooking and washing up. And together we raise money for the climate: every rider in the peloton raises at least €1,000."
   },
   "colToAction": {
     "subtitle": "Eleven climbs. Eleven calls to action.",
@@ -312,7 +314,14 @@
     "sourceOther": "Other",
     "submit": "Send",
     "success": "Thank you for your interest! We will get back to you soon. You will receive a confirmation by email.",
-    "error": "Something went wrong. Please try again, or email joost@cycling4climate.nl."
+    "error": "Something went wrong. Please try again, or email joost@cycling4climate.nl.",
+    "teamTitle": "A group journey: we make it a success together",
+    "teamIntro": "The Glorious Glacier Ride is a group journey. With the peloton we make it a success together: on the bike, while fundraising and at the campsite.",
+    "teamCamp": "<strong>At the campsite:</strong> we sleep in our own tents. Your tent and luggage are transported.",
+    "teamFunds": "<strong>Fundraising:</strong> every rider in the peloton raises at least €1,000. That is roughly the yearly CO₂ footprint of an average European (about 7 tons, at €150 per ton), which we remove from the air together.",
+    "teamMeals": "<strong>Eating together:</strong> a cook buys the ingredients and prepares nourishing meals. We all lend a hand with cooking and washing up.",
+    "teamOwn": "Riding one or more stages, or the route on your own? Then you also start your own fundraising campaign, without a minimum amount.",
+    "teamCheck": "I join as a team member: I raise at least €1,000 and help with cooking and washing up. *"
   },
   "thankYou": {
     "metaTitle": "Thank you | Glorious Glacier Ride",
@@ -367,7 +376,7 @@
     "mapButton": "Map, stages and postcards",
     "joinTitle": "Choose how you join",
     "fullTitle": "Ride all nine days",
-    "fullText": "Join the peloton from Innsbruck to Chamonix. We camp, and your luggage travels ahead. We aim to keep the cost under €1,000, including meals, lodging, roadside assistance and luggage transport.",
+    "fullText": "Join the peloton from Innsbruck to Chamonix. We camp in our own tents, your luggage travels ahead and a cook prepares the meals; cooking and washing up we do together. You raise at least €1,000 for the climate. The trip itself should cost less than €1,000, including meals, lodging, roadside assistance and luggage transport.",
     "interestButton": "Register your interest",
     "stageTitle": "Ride one or more stages",
     "stageText": "Start with us in Innsbruck, climb the Stelvio on its car- and motorbike-free Bike Day on 28 August, or ride the last stage into Chamonix. You can also cycle the route on your own.",

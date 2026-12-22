@@ -16,7 +16,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/png" href="/img/favicon.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;1,400&display=swap">
-    <link rel="stylesheet" href="/css/style.css?v2.2">
+    <link rel="stylesheet" href="/css/style.css?v2.3">
     <script type="module" src="/js/index.js?v2.0"></script>
 </head>
 
@@ -56,6 +56,16 @@
 
 <section><div class="wrap text flow">
     <p data-i18n="interest.intro">Are you ready for your adventure of 2027? On Friday 27 August we aim to start the Glorious Glacier Ride from Innsbruck with a peloton of 50 riders from all over Europe. On Thursday afternoon (26 August) we welcome everyone in Innsbruck. This is optional: you can also join us on Friday morning. To be as close to nature as possible and enjoy the Alps, we’ll be staying at campgrounds. Your tent, sleeping pad, sleeping bag, and other luggage will be transported (but you’re also welcome to carry them on your bike, of course). We aim to keep the cost of the trip under €1,000. This includes meals, lodging, roadside assistance, and luggage transport. You’ll need to arrange your own travel to Innsbruck and back home.</p>
+    <div class="team_box" id="teamBox">
+      <h2 data-i18n="interest.teamTitle">A group journey: we make it a success together</h2>
+      <p data-i18n="interest.teamIntro">The Glorious Glacier Ride is a group journey. With the peloton we make it a success together: on the bike, while fundraising and at the campsite.</p>
+      <ul>
+        <li data-i18n="interest.teamCamp"><strong>At the campsite:</strong> we sleep in our own tents. Your tent and luggage are transported.</li>
+        <li data-i18n="interest.teamFunds"><strong>Fundraising:</strong> every rider in the peloton raises at least €1,000. That is roughly the yearly CO₂ footprint of an average European (about 7 tons, at €150 per ton), which we remove from the air together.</li>
+        <li data-i18n="interest.teamMeals"><strong>Eating together:</strong> a cook buys the ingredients and prepares nourishing meals. We all lend a hand with cooking and washing up.</li>
+      </ul>
+      <p class="form_note" data-i18n="interest.teamOwn">Riding one or more stages, or the route on your own? Then you also start your own fundraising campaign, without a minimum amount.</p>
+    </div>
     <!-- Hidden spans used by JS to read translated success/error messages -->
                     <span id="formSuccessText" data-i18n="interest.success" style="display:none">Thank you for your interest! We will get back to you soon. You will receive a confirmation by email.</span>
                     <span id="formErrorText" data-i18n="interest.error" style="display:none">Something went wrong. Please try again, or email joost@cycling4climate.nl.</span>
@@ -106,6 +116,12 @@
                                     <span data-i18n="interest.participationSelf">🗺️ On my own, at a time that suits me</span>
                                 </label>
                             </div>
+                        </div>
+                        <div class="form_group" id="teamGroup" hidden>
+                            <label class="form_checkbox_label team_check">
+                                <input type="checkbox" id="int_team" name="teamCommitment" value="yes">
+                                <span data-i18n="interest.teamCheck">I join as a team member: I raise at least €1,000 and help with cooking and washing up. *</span>
+                            </label>
                         </div>
                         <div class="form_group">
                             <label for="int_motivation" data-i18n="interest.motivation">Why would you like to ride the Glorious Glacier Ride?</label>
@@ -161,6 +177,18 @@
         var form = document.getElementById('interestForm');
         if (!form) return;
         var msg = document.getElementById('formMessage');
+
+        // The team commitment applies to the peloton only
+        var teamGroup = document.getElementById('teamGroup');
+        var teamBox = document.getElementById('int_team');
+        form.querySelectorAll('input[name="participation"]').forEach(function (r) {
+            r.addEventListener('change', function () {
+                var peloton = form.querySelector('input[name="participation"]:checked').value === 'peloton';
+                teamGroup.hidden = !peloton;
+                teamBox.required = peloton;
+                if (!peloton) teamBox.checked = false;
+            });
+        });
 
         function showMessage(type, text) {
             msg.className = 'form_message ' + type;

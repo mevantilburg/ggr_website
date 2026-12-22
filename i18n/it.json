@@ -226,7 +226,7 @@
     "question8": "Come viene utilizzato il mio contributo?",
     "answer8": "Se doni tramite una cartolina, 5 € sono utilizzati per i costi di stampa e spedizione. La parte rimanente viene utilizzata per finanziare un progetto di rimozione di CO₂ dei Carboneers. La Fondazione Cycling 4 Climate riscuote la tua donazione e, alla fine, l’intero importo viene utilizzato per rimuovere CO₂.",
     "question9": "Come posso pedalare la Glorious Glacier Ride?",
-    "answer9": "Prima di tutto, è ovvio che hai bisogno di una buona forma fisica! In secondo luogo, devi essere disposto a lanciare una campagna di rimozione di CO₂. Il tuo obiettivo è rimuovere tante tonnellate di CO₂ (in tonnellate) quanti sono i tuoi anni. Quindi, se hai 30 anni, devi rimuovere 30 tonnellate di CO₂, che al prezzo di 150 € a tonnellata corrisponde a un obiettivo di 4.500 €. In altre parole: mobilita abbastanza persone per rimuovere collettivamente la tua età in CO₂. In media, un europeo emette circa ±<a href='https://www.eea.europa.eu/en/analysis/maps-and-charts/greenhouse-gases-viewer-data-viewers' target='_blank'>7,5 tonnellate</a> di CO₂ all’anno (un olandese ne emette 9 all’anno).<br><br>Se desideri pedalare la GGR, puoi iscriverti <strong><a href='/interest.html'>qui</a></strong>.",
+    "answer9": "Prima di tutto ti serve ovviamente una buona forma fisica! Inoltre avvii una tua raccolta fondi per rimuovere CO₂ dall'atmosfera. Se pedali con il plotone, raccogli almeno 1.000 €: più o meno l'impronta di CO₂ annuale di un europeo medio (circa 7 tonnellate, a 150 € la tonnellata). Se pedali una o più tappe o il percorso per conto tuo, non c'è un importo minimo, ma ogni euro conta.<br><br>Vuoi pedalare la GGR? Iscriviti <strong><a href='/interest.html'>qui</a></strong>.",
     "question10": "Quando si svolge la Glorious Glacier Ride?",
     "answer10": "La terza edizione della Glorious Glacier Ride si svolgerà dal 27 agosto al 4 settembre 2027, da Innsbruck a Chamonix. Puoi percorrere l'intero itinerario o solo alcune tappe, e puoi anche pedalare il percorso da solo o con gli amici in un altro momento. Per iscriversi, compila il modulo <strong><a href='/interest.html'>qui</a></strong>.",
     "question11": "Quanto dura la Glorious Glacier Ride?",
@@ -234,9 +234,11 @@
     "question12": "Posso anche percorrere solo una parte della Glorious Glacier Ride?",
     "answer12": "Sì, è possibile. Idealmente, dovresti passare almeno per i ghiacciai Morteratsch, Rhône e Aletsch, e visitare la Mer de Glace vicino a Chamonix.",
     "question13": "Quanto costa partecipare?",
-    "answer13": "<strong>Tour organizzato con il plotone:</strong> i costi sono ancora in fase di definizione e saranno probabilmente noti all'inizio del 2027.<br><br><strong>Percorso individuale:</strong> la quota di iscrizione è di 50 €. Riceverai il file GPX, la pianificazione giornaliera e una pagina personale di raccolta fondi sul sito web. Riceverai anche i file di stampa digitali delle cartoline da inviare ai tuoi sostenitori e sarai incluso nell’elenco dei Glorious Glacier Riders.<br><br><a href='/interest.html'>Faccelo sapere</a>.",
+    "answer13": "<strong>Tour organizzato con il plotone:</strong> puntiamo a restare sotto i 1.000 €, con campeggio, pasti del nostro cuoco, assistenza stradale e trasporto bagagli inclusi. L'importo esatto sarà probabilmente noto all'inizio del 2027. La tenda la porti tu.<br><br><strong>Percorso individuale:</strong> la quota di iscrizione è di 50 €. Riceverai il file GPX, la pianificazione giornaliera e una pagina personale di raccolta fondi sul sito web. Riceverai anche i file di stampa digitali delle cartoline da inviare ai tuoi sostenitori e sarai incluso nell’elenco dei Glorious Glacier Riders.<br><br><a href='/interest.html'>Faccelo sapere</a>.",
     "question14": "Con quale semplice misura i comuni hanno influenza?",
-    "answer14": "La lotta contro il cambiamento climatico richiede progetti di grande impatto che riducano drasticamente la CO₂ e politiche che provochino un cambiamento nei comportamenti. Secondo l’IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>il 40–70% dello sforzo di riduzione</a> dipende da questo. Andare più spesso in bicicletta invece di usare l’auto è un tale cambiamento comportamentale. Così come fermare la pubblicità fossile.<br><br> È molto semplice: più pubblicità per i prodotti fossili significa maggiore utilizzo di combustibili fossili e più danni al clima. È quindi essenziale che i comuni introducano <a href='https://www.worldwithoutfossilads.org/' target='_blank'>un divieto di pubblicità fossile</a> nei loro spazi pubblici, come fermate degli autobus, segnali stradali e edifici."
+    "answer14": "La lotta contro il cambiamento climatico richiede progetti di grande impatto che riducano drasticamente la CO₂ e politiche che provochino un cambiamento nei comportamenti. Secondo l’IPCC, <a href='https://www.worldwithoutfossilads.org/listing/ipcc-sixth-assessment-report-mitigation-of-climate-change/' target='_blank'>il 40–70% dello sforzo di riduzione</a> dipende da questo. Andare più spesso in bicicletta invece di usare l’auto è un tale cambiamento comportamentale. Così come fermare la pubblicità fossile.<br><br> È molto semplice: più pubblicità per i prodotti fossili significa maggiore utilizzo di combustibili fossili e più danni al clima. È quindi essenziale che i comuni introducano <a href='https://www.worldwithoutfossilads.org/' target='_blank'>un divieto di pubblicità fossile</a> nei loro spazi pubblici, come fermate degli autobus, segnali stradali e edifici.",
+    "question15": "Cosa ci si aspetta da me nel plotone?",
+    "answer15": "La Glorious Glacier Ride è un viaggio di gruppo: insieme ne facciamo un successo. Pernottiamo in campeggio, nelle nostre tende; la tua tenda e il tuo bagaglio vengono trasportati. Un cuoco compra gli ingredienti e prepara pasti nutrienti, e tutti diamo una mano a cucinare e lavare i piatti. E insieme raccogliamo fondi per il clima: ogni partecipante del plotone raccoglie almeno 1.000 €."
   },
   "colToAction": {
     "subtitle": "Undici salite. Undici inviti all'azione.",
@@ -312,7 +314,14 @@
     "sourceOther": "Altro",
     "submit": "Invia",
     "success": "Grazie per il tuo interesse! Ti ricontatteremo presto. Riceverai una conferma via e-mail.",
-    "error": "Qualcosa è andato storto. Riprova oppure scrivi a joost@cycling4climate.nl."
+    "error": "Qualcosa è andato storto. Riprova oppure scrivi a joost@cycling4climate.nl.",
+    "teamTitle": "Un viaggio di gruppo: insieme ne facciamo un successo",
+    "teamIntro": "La Glorious Glacier Ride è un viaggio di gruppo. Nel plotone ne facciamo un successo insieme: in bici, nella raccolta fondi e al campeggio.",
+    "teamCamp": "<strong>Al campeggio:</strong> dormiamo nelle nostre tende. La tua tenda e il tuo bagaglio vengono trasportati.",
+    "teamFunds": "<strong>Raccolta fondi:</strong> ogni partecipante del plotone raccoglie almeno 1.000 €. È più o meno l'impronta di CO₂ annuale di un europeo medio (circa 7 tonnellate, a 150 € la tonnellata), che rimuoviamo insieme dall'atmosfera.",
+    "teamMeals": "<strong>Mangiare insieme:</strong> un cuoco compra gli ingredienti e prepara pasti nutrienti. A cucinare e lavare i piatti diamo una mano tutti.",
+    "teamOwn": "Pedali una o più tappe, o il percorso per conto tuo? Allora avvii anche tu una raccolta fondi personale, senza importo minimo.",
+    "teamCheck": "Partecipo come membro della squadra: raccolgo almeno 1.000 € e aiuto a cucinare e lavare i piatti. *"
   },
   "thankYou": {
     "metaTitle": "Grazie | Glorious Glacier Ride",
@@ -367,7 +376,7 @@
     "mapButton": "Mappa, tappe e cartoline",
     "joinTitle": "Scegli come partecipare",
     "fullTitle": "Pedala per tutti i nove giorni",
-    "fullText": "Unisciti al plotone da Innsbruck a Chamonix. Dormiamo in campeggio e il tuo bagaglio viene trasportato. Vogliamo restare sotto i 1.000 €, con pasti, alloggio, assistenza stradale e trasporto bagagli inclusi.",
+    "fullText": "Unisciti al plotone da Innsbruck a Chamonix. Campeggiamo nelle nostre tende, il tuo bagaglio viene trasportato e un cuoco prepara i pasti; cucinare e lavare i piatti lo facciamo insieme. Raccogli almeno 1.000 € per il clima. Il viaggio in sé dovrebbe costare meno di 1.000 €, con pasti, alloggio, assistenza stradale e trasporto bagagli inclusi.",
     "interestButton": "Segnala il tuo interesse",
     "stageTitle": "Pedala per una o più tappe",
     "stageText": "Parti con noi da Innsbruck, scala lo Stelvio nel Bike Day senza auto né moto del 28 agosto, o percorri l'ultima tappa fino a Chamonix. Puoi anche percorrere l'itinerario per conto tuo.",

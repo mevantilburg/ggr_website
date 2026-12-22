@@ -25,7 +25,8 @@ var FIELDS = [
   ['birthYear', 'Year of birth'],
   ['participation', 'Participation'],
   ['motivation', 'Motivation'],
-  ['source', 'How found']
+  ['source', 'How found'],
+  ['teamCommitment', 'Team commitment (peloton)']
 ];
 
 var CONFIRMATION = {
@@ -69,6 +70,7 @@ function doPost(e) {
   record.language = lang;
   record.email = email;
   record.participation = { peloton: 'Met het peloton', self: 'Zelf fietsen' }[record.participation] || record.participation;
+  record.teamCommitment = record.teamCommitment === 'yes' ? 'Ja: min. €1.000 inzamelen, helpen met koken en afwas' : '';
 
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
@@ -110,6 +112,12 @@ function getSheet_() {
     sheet.appendRow(FIELDS.map(function (f) { return f[1]; }));
     sheet.setFrozenRows(1);
     sheet.getRange(1, 1, 1, FIELDS.length).setFontWeight('bold');
+  } else if (sheet.getLastColumn() < FIELDS.length) {
+    // A field was added later: write the missing column headers
+    var start = sheet.getLastColumn() + 1;
+    sheet.getRange(1, start, 1, FIELDS.length - start + 1)
+      .setValues([FIELDS.slice(start - 1).map(function (f) { return f[1]; })])
+      .setFontWeight('bold');
   }
   return sheet;
 }
@@ -132,6 +140,6 @@ function json_(obj) {
 function testSubmission() {
   doPost({ parameter: {
     firstName: 'Test', lastName: 'Rider', email: NOTIFY_TO, phone: '', city: 'Utrecht', country: 'Nederland',
-    birthYear: '1980', participation: 'peloton', motivation: 'Test', source: 'other (Anders)', language: 'nl'
+    birthYear: '1980', participation: 'peloton', motivation: 'Test', source: 'other (Anders)', teamCommitment: 'yes', language: 'nl'
   } });
 }
